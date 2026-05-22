@@ -68,8 +68,8 @@
             Array.isArray(cards) &&
             cards.every(card =>
                 typeof card.category === "string" &&
-                typeof card.word === "string" &&
-                typeof card.summary === "string"
+                typeof card.entry === "string" &&
+                typeof card.definition === "string"
             )
         );
     }
@@ -121,11 +121,11 @@
         if (!card) return;
 
         elements.frontCategory.textContent = card.category;
-        elements.frontWord.textContent = card.word;
+        elements.frontWord.textContent = card.entry;
 
         elements.backCategory.textContent = card.category;
-        elements.backWord.textContent = card.word;
-        elements.cardSummary.textContent = card.summary;
+        elements.backWord.textContent = card.entry;
+        elements.cardSummary.textContent = card.definition;
 
         elements.flashcard.classList.remove("hidden");
         resetCard();

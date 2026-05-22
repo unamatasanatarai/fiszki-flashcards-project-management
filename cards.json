@@ -1,1407 +1,892 @@
 [
   {
     "category": "Procurement / kontakt z klientem",
-    "word": "RFI (Request for Information)",
-    "summary": "Służy do wstępnego zbierania informacji o rynku i możliwościach dostawców. Pozwala organizacji zorientować się w dostępnych rozwiązaniach bez zobowości do zakupu. Jest to fundament do późniejszego zawężenia listy potencjalnych partnerów."
+    "entry": "RFI",
+    "definition": "Request for Information — dokument używany na wczesnym etapie procurementu do zebrania informacji o rynku, dostawcach i dostępnych rozwiązaniach. Nie jest wiążący zakupowo. Pomaga klientowi ocenić możliwości technologiczne, kompetencje vendorów i przygotować shortlistę przed RFP lub RFQ."
   },
   {
     "category": "Procurement / kontakt z klientem",
-    "word": "RFP (Request for Proposal)",
-    "summary": "To prośba o przedstawienie konkretnego rozwiązania i oferty na zdefiniowany problem biznesowy. Dostawcy opisują w nim swoją metodologię, zespół oraz podejście do realizacji celów klienta. Dokument ten jest kluczowy w procesie porównywania merytorycznej wartości ofert."
+    "entry": "RFP",
+    "definition": "Request for Proposal — formalne zapytanie ofertowe dotyczące rozwiązania konkretnego problemu biznesowego. Dostawcy przedstawiają podejście projektowe, architekturę, harmonogram, skład zespołu, estymacje i koszty. RFP służy do porównania jakości, kompetencji i wartości biznesowej ofert."
   },
   {
     "category": "Procurement / kontakt z klientem",
-    "word": "RFQ (Request for Quotation)",
-    "summary": "Skupia się głównie na zapytaniu o cenę za ściśle określony produkt lub usługę. Stosuje się go, gdy specyfikacja jest jasna i jedynym głównym kryterium wyboru jest koszt. Pomaga w szybkim porównaniu finansowym różnych dostawców."
+    "entry": "RFQ",
+    "definition": "Request for Quotation — zapytanie skupione głównie na cenie dla jasno zdefiniowanego produktu lub usługi. Używane, gdy zakres i wymagania są już ustalone, a głównym kryterium wyboru jest koszt, warunki handlowe lub termin dostawy."
   },
   {
     "category": "Procurement / kontakt z klientem",
-    "word": "ITT (Invitation to Tender)",
-    "summary": "Formalne zaproszenie do wzięcia udziału w przetargu, określające zasady składania ofert. Zawiera szczegółowe instrukcje dotyczące wymaganej dokumentacji i terminów. Jest to oficjalny start procesu konkurencyjnego wyboru dostawcy."
+    "entry": "ITT",
+    "definition": "Invitation to Tender — formalne zaproszenie do udziału w przetargu. Zawiera wymagania formalne, kryteria oceny ofert, terminy oraz warunki składania dokumentacji. Najczęściej stosowane w dużych organizacjach i sektorze publicznym."
   },
   {
     "category": "Procurement / kontakt z klientem",
-    "word": "Tender / Bid",
-    "summary": "Jest to konkretna oferta przetargowa składana przez dostawcę w odpowiedzi na zaproszenie. Zawiera pełną propozycję wartości, wycenę oraz harmonogram realizacji. Wygrany \"bid\" staje się podstawą do negocjacji kontraktowych."
+    "entry": "Tender / Bid",
+    "definition": "Oferta przetargowa składana przez dostawcę w odpowiedzi na ITT, RFP lub RFQ. Zawiera zakres prac, harmonogram, koszty, model delivery, ryzyka i warunki handlowe. Wygrany bid często staje się podstawą negocjacji kontraktu."
   },
   {
     "category": "Procurement / kontakt z klientem",
-    "word": "Proposal",
-    "summary": "Propozycja rozwiązania, która pokazuje klientowi, jak dostawca zamierza rozwiązać jego problemy. Często zawiera analizę korzyści, opis podejścia projektowego i prezentację kompetencji zespołu. Jest to główne narzędzie sprzedażowe na etapie pre-sales."
+    "entry": "Proposal",
+    "definition": "Dokument sprzedażowo-konsultingowy przedstawiający rekomendowane rozwiązanie dla klienta. Zawiera podejście biznesowe i technologiczne, korzyści, zakres projektu, model współpracy oraz argumenty pokazujące wartość dostawcy."
   },
   {
     "category": "Procurement / kontakt z klientem",
-    "word": "SoW (Statement of Work)",
-    "summary": "Dokument definiujący dokładny zakres prac, produkty cząstkowe oraz warunki realizacji. Określa ramy czasowe, kamienie milowe i akceptowalne standardy jakości. SoW stanowi najczęściej załącznik techniczny do głównej umowy."
+    "entry": "SoW",
+    "definition": "Statement of Work — dokument definiujący szczegółowy zakres prac, deliverables, harmonogram, odpowiedzialności, kryteria akceptacji i sposób rozliczenia projektu. SoW ogranicza ryzyko scope creep i stanowi operacyjny załącznik do kontraktu lub MSA."
   },
   {
     "category": "Procurement / kontakt z klientem",
-    "word": "Contract",
-    "summary": "Formalna umowa z klientem, która nadaje moc prawną ustaleniom projektowym. Określa prawa i obowiązki obu stron oraz konsekwencje niedotrzymania warunków. Stanowi nadrzędny dokument regulujący współpracę."
+    "entry": "Contract",
+    "definition": "Prawnie wiążąca umowa regulująca współpracę między klientem a dostawcą. Określa prawa i obowiązki stron, odpowiedzialność, warunki płatności, własność intelektualną, SLA, kary umowne oraz zasady rozwiązania współpracy."
   },
   {
     "category": "Procurement / kontakt z klientem",
-    "word": "MSA (Master Service Agreement)",
-    "summary": "Ramowa umowa współpracy, która określa ogólne warunki dla wielu przyszłych projektów. Dzięki niej nie trzeba negocjować warunków prawnych przy każdym nowym zleceniu, a jedynie dopisywać kolejne SoW. Przyspiesza to proces uruchamiania nowych inicjatyw z tym samym dostawcą."
+    "entry": "MSA",
+    "definition": "Master Service Agreement — ramowa umowa definiująca ogólne warunki współpracy między stronami dla wielu projektów. Standaryzuje kwestie prawne i finansowe, dzięki czemu kolejne inicjatywy uruchamia się poprzez osobne SoW bez ponownych negocjacji całej umowy."
   },
   {
     "category": "Procurement / kontakt z klientem",
-    "word": "SLA (Service Level Agreement)",
-    "summary": "Umowa określająca gwarantowane poziomy świadczonych usług, np. czas reakcji na błędy. Definiuje mierzalne parametry, takie jak dostępność systemu czy czas naprawy usterki. Zawiera również kary umowne za niedotrzymanie tych standardów."
+    "entry": "SLA",
+    "definition": "Service Level Agreement — dokument definiujący mierzalne parametry jakości usług, np. uptime, response time, resolution time czy dostępność supportu. SLA zawiera KPI, poziomy priorytetów incydentów oraz konsekwencje za niedotrzymanie uzgodnionych poziomów usług."
   },
   {
     "category": "Procurement / kontakt z klientem",
-    "word": "NDA (Non-Disclosure Agreement)",
-    "summary": "Umowa poufności chroniąca wrażliwe informacje wymieniane podczas rozmów i współpracy. Jest zazwyczaj podpisywana na samym początku kontaktu, jeszcze przed ujawnieniem szczegółów biznesowych. Zapewnia bezpieczeństwo własności intelektualnej obu stron."
+    "entry": "NDA",
+    "definition": "Non-Disclosure Agreement — umowa poufności zabezpieczająca wymianę informacji biznesowych, technicznych i finansowych między stronami. Chroni własność intelektualną, dane klientów i know-how przed nieautoryzowanym ujawnieniem."
   },
   {
     "category": "Procurement / kontakt z klientem",
-    "word": "Procurement Plan",
-    "summary": "Plan zakupów, który określa co, kiedy i od kogo zostanie kupione na potrzeby projektu. Zawiera harmonogram kontraktacji oraz budżet przewidziany na zewnętrzne zasoby. Pomaga w koordynacji działań logistycznych i finansowych."
+    "entry": "Procurement Plan",
+    "definition": "Plan zakupowy określający strategię pozyskiwania produktów, usług i vendorów w projekcie. Zawiera harmonogram zakupów, budżet, model kontraktacji, kryteria wyboru dostawców oraz zarządzanie ryzykiem procurementowym."
   },
   {
     "category": "Procurement / kontakt z klientem",
-    "word": "Vendor Evaluation",
-    "summary": "Proces oceny dostawców pod kątem ich zdolności do realizacji zlecenia. Wykorzystuje systemy punktowe, analizę referencji oraz ocenę stabilności finansowej. Wynik tej oceny decyduje o wyborze partnera biznesowego."
+    "entry": "Vendor Evaluation",
+    "definition": "Proces oceny dostawców pod kątem kompetencji, jakości usług, doświadczenia, stabilności finansowej, zgodności technologicznej i ryzyka współpracy. Często oparty o scoring, referencje, PoC lub due diligence."
   },
   {
     "category": "Procurement / kontakt z klientem",
-    "word": "Due Diligence",
-    "summary": "Dogłębna analiza i weryfikacja partnera przed podpisaniem kontraktu. Obejmuje sprawdzenie aspektów prawnych, finansowych oraz technicznych dostawcy. Ma na celu zminimalizowanie ryzyka wejścia w relację z niepewnym podmiotem."
+    "entry": "Due Diligence",
+    "definition": "Szczegółowa analiza partnera biznesowego przed podpisaniem umowy. Obejmuje weryfikację finansową, prawną, operacyjną, technologiczną i compliance. Celem jest identyfikacja ryzyk związanych ze współpracą lub inwestycją."
   },
   {
     "category": "Procurement / kontakt z klientem",
-    "word": "Commercials",
-    "summary": "Ogół warunków finansowych współpracy, w tym ceny, terminy płatności i rabaty. Określają model rozliczeń, np. stałą cenę lub stawki godzinowe. Są kluczowym elementem negocjacji handlowych."
+    "entry": "Commercials",
+    "definition": "Warunki handlowe współpracy obejmujące pricing, model rozliczeń, terminy płatności, rabaty, limity budżetowe i warunki fakturowania. Commercials są kluczowym elementem negocjacji między klientem a dostawcą."
   },
   {
     "category": "Procurement / kontakt z klientem",
-    "word": "Rate Card",
-    "summary": "Cennik stawek za godzinę lub dzień pracy specjalistów o różnych kompetencjach. Pozwala klientowi przewidzieć koszty związane z zaangażowaniem konkretnych ról, takich jak programista czy architekt. Jest fundamentem wycen w modelu Time & Materials."
+    "entry": "Rate Card",
+    "definition": "Tabela stawek określająca koszt pracy poszczególnych ról lub kompetencji, np. PM, Developer, QA czy Architect. Najczęściej używana w modelu Time & Materials do estymacji budżetu i wyceny zasobów projektowych."
   },
   {
     "category": "Procurement / kontakt z klientem",
-    "word": "BAFO (Best and Final Offer)",
-    "summary": "Ostateczna i najlepsza oferta handlowa składana po zakończeniu negocjacji. Jest to ostatnia szansa dla dostawcy na przekonanie klienta ceną lub zakresem przed podjęciem decyzji. Po otrzymaniu BAFO klient zazwyczaj dokonuje finalnego wyboru."
+    "entry": "BAFO",
+    "definition": "Best and Final Offer — finalna wersja oferty składana po zakończeniu negocjacji handlowych. Zawiera ostateczne warunki cenowe, zakres i warunki współpracy przed podjęciem decyzji przez klienta."
   },
   {
     "category": "Procurement / kontakt z klientem",
-    "word": "Call / Discovery Call",
-    "summary": "Rozmowa mająca na celu zbadanie potrzeb klienta i zrozumienie jego problemów. Jest to często pierwszy bezpośredni kontakt, który pozwala \"wyczuć\" oczekiwania drugiej strony. Informacje z tej rozmowy są kluczowe do przygotowania dobrej propozycji."
+    "entry": "Call / Discovery Call",
+    "definition": "Wstępna rozmowa z klientem mająca na celu poznanie jego potrzeb biznesowych, problemów, oczekiwań i ograniczeń projektowych. Discovery Call pomaga doprecyzować scope, ryzyka oraz przygotować adekwatną ofertę lub estymację."
   },
   {
     "category": "Procurement / kontakt z klientem",
-    "word": "Pre-sales",
-    "summary": "Etap wsparcia sprzedaży, w którym eksperci techniczni pomagają przygotować ofertę. Ich zadaniem jest dopasowanie technologii i podejścia do realnych potrzeb biznesowych klienta. Pre-sales kończy się zazwyczaj z chwilą podpisania kontraktu."
+    "entry": "Pre-sales",
+    "definition": "Etap wsparcia sprzedaży przed podpisaniem kontraktu, angażujący ekspertów biznesowych i technicznych. Obejmuje discovery, warsztaty, estymacje, przygotowanie ofert, architektury rozwiązania i prezentacji dla klienta."
   },
   {
     "category": "Procurement / kontakt z klientem",
-    "word": "Client Workshop",
-    "summary": "Warsztat z klientem służący wspólnemu wypracowaniu wymagań lub koncepcji rozwiązania. Pozwala na budowanie relacji i zapewnia, że obie strony jednakowo rozumieją cele projektu. Jest to intensywna forma pracy nad produktem."
+    "entry": "Client Workshop",
+    "definition": "Warsztat roboczy z klientem służący zbieraniu wymagań, definiowaniu scope, mapowaniu procesów lub wypracowaniu koncepcji produktu. Ułatwia alignment interesariuszy i redukuje ryzyko błędnego zrozumienia wymagań."
   },
   {
     "category": "Klient i współpraca",
-    "word": "Client / Customer",
-    "summary": "Podmiot lub osoba, która zamawia produkt i finansuje przedsięwzięcie. Jest głównym odbiorcą wartości płynącej z projektu. Jego zadowolenie jest nadrzędnym miernikiem sukcesu."
+    "entry": "Client / Customer",
+    "definition": "Osoba lub organizacja finansująca projekt oraz odbiorca produktu lub usługi. Klient definiuje wymagania biznesowe, oczekiwaną wartość i kryteria sukcesu. W projektach B2B często uczestniczy w akceptacjach, priorytetyzacji i decyzjach strategicznych."
   },
   {
     "category": "Klient i współpraca",
-    "word": "Stakeholder",
-    "summary": "Interesariusz, czyli każda osoba lub grupa, na którą projekt ma wpływ lub która może na niego wpływać. Może to być użytkownik końcowy, manager innego działu czy organ regulacyjny. Zarządzanie ich oczekiwaniami jest kluczowe dla uniknięcia konfliktów."
+    "entry": "Stakeholder",
+    "definition": "Interesariusz — każda osoba, grupa lub organizacja mająca wpływ na projekt albo pozostająca pod jego wpływem. Stakeholderzy mogą wspierać projekt, blokować decyzje lub definiować wymagania biznesowe i operacyjne."
   },
   {
     "category": "Klient i współpraca",
-    "word": "Key Stakeholder",
-    "summary": "Kluczowy interesariusz, którego decyzje mają krytyczne znaczenie dla losów projektu. To osoby, których wsparcie jest niezbędne do sprawnej realizacji prac. Wymagają one szczególnej uwagi i regularnej komunikacji."
+    "entry": "Key Stakeholder",
+    "definition": "Kluczowy interesariusz posiadający wysoki wpływ na decyzje projektowe, budżet, priorytety lub akceptację rozwiązania. Skuteczne zarządzanie relacją z key stakeholderami jest krytyczne dla powodzenia projektu."
   },
   {
     "category": "Klient i współpraca",
-    "word": "Sponsor",
-    "summary": "Osoba posiadająca autorytet i budżet, aby umożliwić realizację projektu. Odpowiada za usunięcie blokad na wysokim szczeblu i zatwierdzenie głównych zmian. Jest głównym \"właścicielem\" uzasadnienia biznesowego projektu."
+    "entry": "Sponsor",
+    "definition": "Osoba odpowiedzialna za biznesowe wsparcie projektu, zapewnienie budżetu oraz podejmowanie strategicznych decyzji. Sponsor zatwierdza kluczowe zmiany, usuwa organizacyjne blokery i odpowiada za utrzymanie business case."
   },
   {
     "category": "Klient i współpraca",
-    "word": "Executive Sponsor",
-    "summary": "Członek najwyższego kierownictwa, który wspiera projekt strategicznie. Jego rola polega na zapewnieniu zgodności projektu z celami całej organizacji. Interweniuje w sytuacjach krytycznych wymagających decyzji na poziomie zarządu."
+    "entry": "Executive Sponsor",
+    "definition": "Członek najwyższego kierownictwa wspierający projekt na poziomie strategicznym i organizacyjnym. Zapewnia alignment projektu z celami firmy oraz eskaluje i rozwiązuje problemy wymagające decyzji executive-level."
   },
   {
     "category": "Klient i współpraca",
-    "word": "Account Manager",
-    "summary": "Osoba odpowiedzialna za budowanie długofalowej relacji handlowej z klientem. Skupia się na sprzedaży kolejnych usług i dbaniu o ogólną satysfakcję partnera. Jest głównym punktem kontaktu w sprawach biznesowych i kontraktowych."
+    "entry": "Account Manager",
+    "definition": "Osoba odpowiedzialna za rozwój relacji biznesowej z klientem, utrzymanie kontraktu i sprzedaż dodatkowych usług. Zarządza komunikacją handlową, negocjacjami oraz długoterminową satysfakcją klienta."
   },
   {
     "category": "Klient i współpraca",
-    "word": "Engagement Manager",
-    "summary": "Manager dbający o to, by współpraca operacyjna przebiegała zgodnie z umową. Łączy świat sprzedaży ze światem dostarczania (delivery). Odpowiada za to, by obietnice złożone klientowi miały pokrycie w rzeczywistości."
+    "entry": "Engagement Manager",
+    "definition": "Manager odpowiedzialny za całościową jakość współpracy z klientem od strony operacyjnej i biznesowej. Łączy sprzedaż z delivery, monitoruje ryzyka, satysfakcję klienta oraz zgodność realizacji z ustaleniami kontraktowymi."
   },
   {
     "category": "Klient i współpraca",
-    "word": "Delivery Manager",
-    "summary": "Osoba odpowiedzialna za to, aby projekt został dowieziony na czas, w budżecie i jakości. Zarządza zespołami realizacyjnymi i dba o sprawność procesów wytwórczych. Jest rozliczany z efektów końcowych i terminowości."
+    "entry": "Delivery Manager",
+    "definition": "Osoba odpowiedzialna za skuteczne dostarczenie projektu lub usług zgodnie z zakresem, budżetem, harmonogramem i jakością. Zarządza zespołami delivery, ryzykiem operacyjnym oraz efektywnością procesu realizacji."
   },
   {
     "category": "Klient i współpraca",
-    "word": "Customer Success Manager (CSM)",
-    "summary": "Skupia się na tym, aby klient realnie czerpał korzyści z zakupionego rozwiązania. Pomaga we wdrożeniu produktu i edukacji użytkowników. Jego celem jest utrzymanie klienta i zapobieganie jego rezygnacji (churn)."
+    "entry": "CSM",
+    "definition": "Customer Success Manager — rola odpowiedzialna za osiągnięcie przez klienta realnej wartości biznesowej z produktu lub usługi. CSM wspiera adopcję rozwiązania, onboarding, retencję klienta oraz ograniczanie churnu."
   },
   {
     "category": "Klient i współpraca",
-    "word": "Steering Committee",
-    "summary": "Komitet sterujący, czyli organ decyzyjny składający się z kluczowych interesariuszy i sponsorów. Spotyka się regularnie, aby podejmować strategiczne decyzje i monitorować postępy. Jest najwyższą instancją w strukturze nadzoru nad projektem."
+    "entry": "Steering Committee",
+    "definition": "Komitet sterujący składający się z kluczowych sponsorów i interesariuszy projektu. Podejmuje strategiczne decyzje, zatwierdza istotne zmiany, monitoruje status projektu oraz rozwiązuje wysokopoziomowe ryzyka i eskalacje."
   },
   {
     "category": "Klient i współpraca",
-    "word": "Escalation",
-    "summary": "Proces zgłaszania problemów na wyższy szczebel zarządzania, gdy nie można ich rozwiązać na poziomie operacyjnym. Służy do szybkiego odblokowania prac w sytuacjach kryzysowych. Nie jest to porażka, lecz narzędzie do zarządzania trudnymi sytuacjami."
+    "entry": "Escalation",
+    "definition": "Formalne przekazanie problemu na wyższy poziom decyzyjny, gdy nie może zostać rozwiązany operacyjnie. Eskalacja służy szybkiemu usuwaniu blockerów, ograniczaniu ryzyka i ochronie harmonogramu projektu."
   },
   {
     "category": "Klient i współpraca",
-    "word": "Escalation Path",
-    "summary": "Jasno zdefiniowana ścieżka, która mówi, do kogo należy się zwrócić z problemem. Określa kolejne poziomy zarządzania (np. PM -> DM -> Sponsor). Dzięki niej każdy wie, jak szybko i skutecznie eskalować sprawę."
+    "entry": "Escalation Path",
+    "definition": "Zdefiniowana ścieżka eskalacji określająca kolejność osób lub ról odpowiedzialnych za rozwiązywanie problemów na kolejnych poziomach organizacji. Zapewnia szybkie i uporządkowane podejmowanie decyzji krytycznych."
   },
   {
     "category": "Klient i współpraca",
-    "word": "Client Communication",
-    "summary": "Systematyczny proces wymiany informacji z klientem o postępach i problemach. Obejmuje raporty, maile, spotkania i prezentacje. Dobra komunikacja buduje zaufanie i zapobiega nieporozumieniom."
+    "entry": "Client Communication",
+    "definition": "Proces regularnej komunikacji z klientem obejmujący statusy, raporty, spotkania, eskalacje i prezentacje. Skuteczna komunikacja buduje zaufanie, redukuje ryzyko nieporozumień i wspiera expectation management."
   },
   {
     "category": "Klient i współpraca",
-    "word": "Governance Model",
-    "summary": "Model nadzoru określający zasady podejmowania decyzji i raportowania w projekcie. Definiuje role, odpowiedzialności oraz częstotliwość spotkań decyzyjnych. Zapewnia transparentność i porządek w strukturze projektu."
+    "entry": "Governance Model",
+    "definition": "Model zarządzania i nadzoru definiujący role, odpowiedzialności, procesy decyzyjne, poziomy raportowania oraz strukturę spotkań w projekcie lub programie. Governance zapewnia transparentność i kontrolę nad delivery."
   },
   {
     "category": "Klient i współpraca",
-    "word": "Stakeholder Management",
-    "summary": "Strategiczne zarządzanie relacjami z interesariuszami w celu zyskania ich poparcia. Polega na analizie ich potrzeb i dostosowaniu komunikacji do ich profilu. Pomaga w minimalizowaniu oporu wobec zmian wprowadzanych przez projekt."
+    "entry": "Stakeholder Management",
+    "definition": "Proces identyfikacji, analizy i zarządzania relacjami z interesariuszami projektu. Obejmuje dopasowanie komunikacji, budowanie poparcia oraz minimalizowanie konfliktów i oporu wobec zmian."
   },
   {
     "category": "Klient i współpraca",
-    "word": "Stakeholder Mapping",
-    "summary": "Narzędzie służące do wizualizacji i kategoryzacji interesariuszy pod kątem ich wpływu i zainteresowania. Pozwala zidentyfikować, kto jest sojusznikiem, a kto może blokować projekt. Ułatwia priorytetyzację działań komunikacyjnych."
+    "entry": "Stakeholder Mapping",
+    "definition": "Technika klasyfikowania interesariuszy według poziomu wpływu, zainteresowania i nastawienia do projektu. Pomaga ustalić priorytety komunikacji oraz strategię zarządzania relacjami."
   },
   {
     "category": "Klient i współpraca",
-    "word": "Expectation Management",
-    "summary": "Aktywne kształtowanie oczekiwań klienta tak, aby były one realistyczne i zgodne z zakresem. Zapobiega rozczarowaniom wynikającym z błędnych założeń co do końcowego produktu. Kluczem jest szczera i wczesna komunikacja o ograniczeniach."
+    "entry": "Expectation Management",
+    "definition": "Proces aktywnego zarządzania oczekiwaniami klienta i interesariuszy poprzez transparentną komunikację zakresu, ograniczeń, ryzyk i terminów. Kluczowy element ograniczania konfliktów i niezadowolenia klienta."
   },
   {
     "category": "Klient i współpraca",
-    "word": "Approval / Sign-off",
-    "summary": "Formalne zatwierdzenie etapu prac, dokumentu lub gotowego produktu. Oznacza akceptację klienta i często wiąże się z wystawieniem faktury. Jest to kluczowy moment zamykający dany fragment harmonogramu."
+    "entry": "Approval / Sign-off",
+    "definition": "Formalna akceptacja deliverable, etapu projektu lub dokumentacji przez uprawnionego interesariusza. Sign-off potwierdza spełnienie uzgodnionych wymagań i często stanowi podstawę do rozliczenia etapu projektu."
   },
   {
     "category": "Klient i współpraca",
-    "word": "Change Request (CR)",
-    "summary": "Formalny wniosek o zmianę w zakresie, harmonogramie lub budżecie projektu. Każdy CR musi zostać przeanalizowany pod kątem wpływu na całość przedsięwzięcia i zatwierdzony. Zapobiega to niekontrolowanemu \"rozmywaniu\" projektu."
+    "entry": "CR",
+    "definition": "Change Request — formalny wniosek o zmianę zakresu, budżetu, harmonogramu lub wymagań projektu. Każdy CR powinien zawierać analizę wpływu na delivery, koszty, ryzyka i zasoby przed zatwierdzeniem."
   },
   {
     "category": "Klient i współpraca",
-    "word": "Workshop",
-    "summary": "Intensywne spotkanie robocze mające na celu rozwiązanie konkretnego problemu lub wypracowanie koncepcji. Wymaga aktywnego udziału wszystkich zaproszonych osób. Kończy się konkretnymi ustaleniami lub prototypami."
+    "entry": "Workshop",
+    "definition": "Warsztat roboczy angażujący interesariuszy w celu analizy problemu, zbierania wymagań, definiowania procesów lub wypracowania rozwiązania. Workshop jest interaktywną formą współpracy nastawioną na konkretne rezultaty."
   },
   {
     "category": "Klient i współpraca",
-    "word": "Kick-off Meeting",
-    "summary": "Spotkanie inaugurujące projekt lub jego nową fazę, angażujące cały zespół i klienta. Służy do przedstawienia celów, ról i zasad współpracy. Buduje energię i wspólne zrozumienie tego, co ma zostać osiągnięte."
+    "entry": "Kick-off Meeting",
+    "definition": "Spotkanie rozpoczynające projekt lub nową fazę prac. Ustala cele, zakres, role, governance, sposób komunikacji oraz kluczowe oczekiwania między zespołem a klientem."
   },
   {
     "category": "Klient i współpraca",
-    "word": "Business Review / QBR",
-    "summary": "Kwartalne (lub cykliczne) spotkanie podsumowujące dotychczasową współpracę na poziomie strategicznym. Pozwala ocenić, czy projekt realizuje cele biznesowe klienta. Jest to czas na rozmowę o przyszłości i ewentualnej zmianie kierunku."
+    "entry": "Business Review / QBR",
+    "definition": "Quarterly Business Review — cykliczne spotkanie strategiczne podsumowujące wyniki współpracy, KPI, wartość biznesową i plany dalszego rozwoju relacji z klientem."
   },
   {
     "category": "Klient i współpraca",
-    "word": "Alignment Meeting",
-    "summary": "Spotkanie mające na celu \"dostrojenie\" oczekiwań różnych stron lub zespołów. Służy wyjaśnieniu rozbieżności i upewnieniu się, że wszyscy idą w tym samym kierunku. Często stosowane po wystąpieniu nieporozumień."
+    "entry": "Alignment Meeting",
+    "definition": "Spotkanie mające na celu uzgodnienie priorytetów, oczekiwań, decyzji lub kierunku działania między zespołami i interesariuszami. Alignment redukuje ryzyko rozbieżności i konfliktów projektowych."
   },
   {
     "category": "Klient i współpraca",
-    "word": "Touchpoint",
-    "summary": "Krótkie, regularne spotkanie lub kontakt służący bieżącej synchronizacji. Pozwala na szybką wymianę informacji bez konieczności organizowania długich warsztatów. Pomaga w utrzymaniu rytmu pracy."
+    "entry": "Touchpoint",
+    "definition": "Regularny punkt kontaktu z klientem lub zespołem służący bieżącej synchronizacji statusu, ryzyk i działań. Touchpointy pomagają utrzymać ciągłość komunikacji i szybkie reagowanie na problemy."
   },
   {
     "category": "Klient i współpraca",
-    "word": "Follow-up",
-    "summary": "Działania podejmowane po spotkaniu, mające na celu sprawdzenie realizacji ustaleń. Może to być mail podsumowujący lub krótkie odpytanie o status zadań. Gwarantuje, że ustalenia ze spotkań nie zostaną zapomniane."
+    "entry": "Follow-up",
+    "definition": "Działania wykonywane po spotkaniu lub ustaleniach w celu potwierdzenia decyzji, przypomnienia action items i monitorowania realizacji zobowiązań."
   },
   {
     "category": "Klient i współpraca",
-    "word": "Minutes of Meeting (MoM)",
-    "summary": "Oficjalna notatka ze spotkania zawierająca listę decyzji i przypisanych zadań. Jest to \"pamięć\" projektu, do której można się odwołać w przypadku sporów. Powinna być rozsyłana do wszystkich uczestników zaraz po zakończeniu rozmów."
+    "entry": "MoM",
+    "definition": "Minutes of Meeting — formalne podsumowanie spotkania zawierające decyzje, ustalenia, action items, właścicieli zadań i terminy realizacji. MoM zapewnia ścieżkę audytową i wspólne zrozumienie ustaleń."
   },
   {
     "category": "Fundamenty projektu",
-    "word": "Project",
-    "summary": "Jednorazowe przedsięwzięcie mające określony cel, budżet i ramy czasowe. Różni się od operacji (BAU) tym, że ma swój wyraźny początek i koniec. Jego efektem jest unikalny produkt, usługa lub wynik."
+    "entry": "Project",
+    "definition": "Tymczasowe przedsięwzięcie realizowane w celu dostarczenia unikalnego produktu, usługi lub rezultatu. Projekt posiada określony zakres, budżet, harmonogram, zasoby i jasno zdefiniowany początek oraz koniec."
   },
   {
     "category": "Fundamenty projektu",
-    "word": "Program",
-    "summary": "Grupa powiązanych ze sobą projektów zarządzanych w sposób skoordynowany. Pozwala na osiągnięcie korzyści, które nie byłyby dostępne, gdyby projekty były realizowane osobno. Skupia się na efektach synergii między różnymi inicjatywami."
+    "entry": "Program",
+    "definition": "Zbiór powiązanych projektów zarządzanych wspólnie w celu osiągnięcia korzyści strategicznych i synergii niemożliwych do uzyskania przy niezależnym zarządzaniu projektami."
   },
   {
     "category": "Fundamenty projektu",
-    "word": "Portfolio",
-    "summary": "Zbiór projektów i programów realizowanych przez organizację w celu osiągnięcia celów strategicznych. Zarządzanie portfolio polega na wyborze tych inicjatyw, które przyniosą firmie największą wartość. Pomaga w optymalnym rozdzielaniu zasobów na poziomie całej firmy."
+    "entry": "Portfolio",
+    "definition": "Całość projektów, programów i inicjatyw organizacji zarządzanych w celu realizacji strategii biznesowej oraz optymalizacji inwestycji, priorytetów i alokacji zasobów."
   },
   {
     "category": "Fundamenty projektu",
-    "word": "Project Charter",
-    "summary": "Karta projektu, czyli dokument oficjalnie inicjujący przedsięwzięcie. Zawiera wysoki poziom opisu celów, głównych interesariuszy i uprawnienia Project Managera. Jest to \"konstytucja\" projektu akceptowana przez sponsora."
+    "entry": "Project Charter",
+    "definition": "Dokument formalnie inicjujący projekt, definiujący cele biznesowe, zakres wysokiego poziomu, sponsorów, kluczowych interesariuszy oraz uprawnienia PM-a do prowadzenia projektu."
   },
   {
     "category": "Fundamenty projektu",
-    "word": "Business Case",
-    "summary": "Uzasadnienie biznesowe wyjaśniające, dlaczego warto zainwestować w dany projekt. Zawiera analizę kosztów i korzyści oraz przewidywany zwrot z inwestycji (ROI). Jest regularnie weryfikowane, aby sprawdzić, czy projekt nadal ma sens ekonomiczny."
+    "entry": "Business Case",
+    "definition": "Dokument uzasadniający realizację projektu z perspektywy biznesowej. Zawiera analizę kosztów, korzyści, ryzyk, ROI oraz strategicznego uzasadnienia inwestycji."
   },
   {
     "category": "Fundamenty projektu",
-    "word": "Lifecycle",
-    "summary": "Cykl życia projektu, czyli seria faz, przez które przechodzi od startu do zamknięcia. Może być kaskadowy (sekwencyjny) lub iteracyjny (zwinny). Definiuje ramy czasowe i główne kroki kontrolne w projekcie."
+    "entry": "Lifecycle",
+    "definition": "Cykl życia projektu obejmujący wszystkie fazy od inicjacji do zamknięcia. Lifecycle definiuje sposób planowania, realizacji, kontroli i dostarczania projektu w modelu waterfall, agile lub hybrydowym."
   },
   {
     "category": "Fundamenty projektu",
-    "word": "Phase",
-    "summary": "Wydzielony etap projektu kończący się zazwyczaj dostarczeniem konkretnego rezultatu. Przykłady to analiza, projektowanie, budowa czy testy. Przejście do kolejnej fazy często wymaga formalnej zgody (Stage Gate)."
+    "entry": "Phase",
+    "definition": "Wydzielony etap projektu posiadający określony cel, deliverables i kryteria zakończenia. Fazy pomagają kontrolować postęp projektu i ograniczać ryzyko delivery."
   },
   {
     "category": "Fundamenty projektu",
-    "word": "Stage Gate",
-    "summary": "Punkt decyzyjny na końcu fazy, w którym sprawdza się postępy i sens kontynuacji projektu. Decyzja może brzmieć: kontynuujemy, poprawiamy lub zamykamy projekt. Zapewnia kontrolę nad wydatkami i jakością."
+    "entry": "Stage Gate",
+    "definition": "Formalny punkt kontrolny pomiędzy fazami projektu, w którym ocenia się postęp, ryzyka, budżet i zasadność kontynuacji projektu przed przejściem do kolejnego etapu."
   },
   {
     "category": "Fundamenty projektu",
-    "word": "Deliverable",
-    "summary": "Produkt cząstkowy lub końcowy, który musi zostać dostarczony w ramach projektu. Może to być dokumentacja, kod programu lub gotowe urządzenie. Każdy deliverable powinien mieć zdefiniowane kryteria akceptacji."
+    "entry": "Deliverable",
+    "definition": "Mierzalny rezultat pracy dostarczany w projekcie, np. dokumentacja, funkcjonalność systemu, raport lub produkt końcowy. Deliverable powinien posiadać ownera i kryteria akceptacji."
   },
   {
     "category": "Fundamenty projektu",
-    "word": "Outcome",
-    "summary": "Rezultat lub efekt zmiany, który został osiągnięty dzięki projektowi. W przeciwieństwie do deliverable (produktu), outcome to realna korzyść (np. szybsza obsługa klienta). To właśnie dla \"outcome\" organizacje uruchamiają projekty."
+    "entry": "Outcome",
+    "definition": "Biznesowy efekt lub zmiana osiągnięta dzięki wdrożeniu projektu, np. wzrost sprzedaży, redukcja kosztów lub poprawa efektywności operacyjnej. Outcome koncentruje się na wartości biznesowej, a nie samym deliverable."
   },
   {
     "category": "Fundamenty projektu",
-    "word": "Objective",
-    "summary": "Cel projektu, czyli konkretny i mierzalny wynik, do którego dążymy. Cele powinny być zgodne z metodą SMART (skonkretyzowane, mierzalne, osiągalne, istotne i określone w czasie). Ich realizacja świadczy o sukcesie projektu."
+    "entry": "Objective",
+    "definition": "Konkretny, mierzalny cel projektu lub inicjatywy biznesowej. Objective definiuje oczekiwany rezultat i stanowi podstawę oceny sukcesu projektu."
   },
   {
     "category": "Fundamenty projektu",
-    "word": "Success Criteria",
-    "summary": "Kryteria sukcesu, czyli mierzalne wskaźniki określające, czy cel został osiągnięty. Muszą być uzgodnione z klientem na samym początku prac. Mogą dotyczyć czasu, budżetu, jakości lub satysfakcji użytkowników."
+    "entry": "Success Criteria",
+    "definition": "Mierzalne warunki określające, kiedy projekt zostanie uznany za zakończony sukcesem. Mogą obejmować KPI dotyczące budżetu, harmonogramu, jakości, adopcji produktu lub satysfakcji klienta."
   },
   {
     "category": "Fundamenty projektu",
-    "word": "Milestone",
-    "summary": "Kamień milowy, czyli punkt kontrolny oznaczający ważne zdarzenie w projekcie. Nie ma czasu trwania, lecz oznacza zakończenie kluczowego etapu lub podjęcie ważnej decyzji. Pomaga w monitorowaniu ogólnych postępów bez wchodzenia w detale zadań."
+    "entry": "Milestone",
+    "definition": "Kamień milowy oznaczający osiągnięcie ważnego punktu kontrolnego lub zakończenie kluczowego etapu projektu. Milestone nie posiada czasu trwania i służy monitorowaniu postępu."
   },
   {
     "category": "Fundamenty projektu",
-    "word": "Baseline",
-    "summary": "Linia bazowa, czyli zatwierdzony plan (zakresu, czasu lub kosztu), względem którego mierzy się postępy. Pozwala na obiektywną ocenę, czy projekt ma opóźnienia lub przekracza budżet. Każda zmiana baseline wymaga formalnej procedury."
+    "entry": "Baseline",
+    "definition": "Zatwierdzona wersja planu projektu dotycząca zakresu, harmonogramu lub budżetu, wykorzystywana jako punkt odniesienia do monitorowania odchyleń i zmian."
   },
   {
     "category": "Fundamenty projektu",
-    "word": "Constraint",
-    "summary": "Ograniczenie, które wpływa na sposób realizacji projektu, np. sztywny termin lub limit budżetu. PM musi lawirować między tymi więzami, aby dowieźć wynik. Identyfikacja ograniczeń na starcie pozwala uniknąć nierealistycznych planów."
+    "entry": "Constraint",
+    "definition": "Ograniczenie wpływające na sposób realizacji projektu, np. budżet, termin, zasoby, technologia lub wymagania compliance. Constraints determinują możliwości delivery."
   },
   {
     "category": "Fundamenty projektu",
-    "word": "Triple Constraint",
-    "summary": "Potrójne ograniczenie, czyli relacja między zakresem, czasem i kosztem. Zmiana jednego z tych parametrów zazwyczaj wpływa na pozostałe (np. dodanie funkcji zwiększa koszt lub wydłuża czas). Jest to fundamentalny koncept w zarządzaniu projektami."
+    "entry": "Triple Constraint",
+    "definition": "Model pokazujący zależność między zakresem, czasem i kosztem projektu. Zmiana jednego parametru wpływa na pozostałe, dlatego PM musi balansować między nimi podczas delivery."
   },
   {
     "category": "Fundamenty projektu",
-    "word": "PMO (Project Management Office)",
-    "summary": "Biuro Zarządzania Projektami, które standaryzuje procesy i wspiera kierowników projektów. Może pełnić funkcje kontrolne, wspierające lub bezpośrednio zarządcze. Dba o to, by projekty w firmie były prowadzone według spójnych zasad."
+    "entry": "PMO",
+    "definition": "Project Management Office — jednostka organizacyjna odpowiedzialna za standaryzację metod zarządzania projektami, governance, raportowanie oraz wsparcie PM-ów i portfolio management."
   },
   {
     "category": "Fundamenty projektu",
-    "word": "Benefits Realization",
-    "summary": "Proces monitorowania, czy projekt faktycznie dostarcza zaplanowane korzyści biznesowe. Często dzieje się to już po zakończeniu prac projektowych, w fazie operacyjnej. Pozwala ocenić realną wartość inwestycji dla organizacji."
+    "entry": "Benefits Realization",
+    "definition": "Proces monitorowania i mierzenia, czy projekt dostarczył zakładane korzyści biznesowe określone w business case. Obejmuje analizę KPI i wartości osiągniętej po wdrożeniu rozwiązania."
   },
   {
     "category": "Scope i wymagania",
-    "word": "Scope",
-    "summary": "Zakres projektu, czyli suma wszystkich prac, które muszą zostać wykonane. Definiuje, co jest częścią produktu, a co nim nie jest. Jasny zakres chroni zespół przed nieplanowanym dokładaniem zadań."
+    "entry": "Scope",
+    "definition": "Zakres projektu określający wszystkie prace, funkcjonalności, deliverables i działania wymagane do osiągnięcia celów projektu. Scope definiuje granice projektu oraz stanowi podstawę planowania czasu, kosztów i zasobów."
   },
   {
     "category": "Scope i wymagania",
-    "word": "In Scope / Out of Scope",
-    "summary": "Wyraźne określenie, jakie funkcjonalności lub prace są uwzględnione w projekcie, a jakie nie. Pomaga to zarządzać oczekiwaniami interesariuszy i unikać domysłów. Lista \"out of scope\" jest równie ważna jak lista zadań do wykonania."
+    "entry": "In Scope / Out of Scope",
+    "definition": "Formalne określenie elementów objętych projektem oraz tych, które są wyłączone z realizacji. Pomaga zarządzać oczekiwaniami interesariuszy, ograniczać scope creep i minimalizować nieporozumienia dotyczące odpowiedzialności zespołu."
   },
   {
     "category": "Scope i wymagania",
-    "word": "Scope Creep",
-    "summary": "Niekontrolowane rozszerzanie zakresu projektu bez odpowiedniej zmiany budżetu i harmonogramu. Jest jedną z najczęstszych przyczyn porażek projektowych. PM musi aktywnie monitorować i blokować takie próby poprzez proces Change Request."
+    "entry": "Scope Creep",
+    "definition": "Niekontrolowane rozszerzanie zakresu projektu bez odpowiedniego zwiększenia budżetu, czasu lub zasobów. Scope creep jest jedną z głównych przyczyn opóźnień, przeciążenia zespołów i przekroczenia kosztów projektu."
   },
   {
     "category": "Scope i wymagania",
-    "word": "Requirements",
-    "summary": "Wymagania, czyli potrzeby i oczekiwania interesariuszy, które produkt musi spełniać. Są zbierane podczas wywiadów i warsztatów na początku projektu. Stanowią fundament dla całego procesu projektowania i budowy."
+    "entry": "Requirements",
+    "definition": "Wymagania definiujące potrzeby biznesowe, funkcjonalne i techniczne, które produkt lub system musi spełniać. Requirements stanowią podstawę projektowania, developmentu, testów i akceptacji rozwiązania."
   },
   {
     "category": "Scope i wymagania",
-    "word": "Functional Requirements",
-    "summary": "Wymagania funkcjonalne opisujące, co system ma robić (np. \"użytkownik może się zalogować\"). Definiują konkretne zachowania i funkcje produktu. Są bezpośrednio testowalne przez użytkowników końcowych."
+    "entry": "Functional Requirements",
+    "definition": "Wymagania funkcjonalne opisujące konkretne funkcje i zachowania systemu, np. logowanie użytkownika, generowanie raportu lub obsługa płatności. Określają, co system ma robić z perspektywy użytkownika lub procesu biznesowego."
   },
   {
     "category": "Scope i wymagania",
-    "word": "Non-functional Requirements (NFR)",
-    "summary": "Wymagania niefunkcjonalne określające, jak system ma działać (np. wydajność, bezpieczeństwo). Nie opisują konkretnych funkcji, ale standardy techniczne i jakościowe. Są kluczowe dla stabilności i użyteczności rozwiązania w długim terminie."
+    "entry": "NFR",
+    "definition": "Non-functional Requirements — wymagania niefunkcjonalne definiujące parametry jakościowe systemu, np. wydajność, bezpieczeństwo, skalowalność, dostępność, compliance lub usability. NFR wpływają na architekturę i stabilność rozwiązania."
   },
   {
     "category": "Scope i wymagania",
-    "word": "Business Requirements",
-    "summary": "Wymagania biznesowe określające cele, jakie organizacja chce osiągnąć dzięki projektowi. Odpowiadają na pytanie \"dlaczego to robimy?\". Są zazwyczaj sformułowane na wysokim poziomie przez sponsorów."
+    "entry": "Business Requirements",
+    "definition": "Wymagania biznesowe definiujące cele organizacji, uzasadnienie projektu oraz oczekiwane korzyści biznesowe. Odpowiadają na pytanie, dlaczego projekt jest realizowany i jaką wartość ma dostarczyć."
   },
   {
     "category": "Scope i wymagania",
-    "word": "Technical Requirements",
-    "summary": "Wymagania techniczne opisujące warunki technologiczne, jakie musi spełnić rozwiązanie. Dotyczą architektury, bazy danych, języków programowania czy infrastruktury. Są kluczowe dla zespołu deweloperskiego i architektów."
+    "entry": "Technical Requirements",
+    "definition": "Wymagania techniczne określające standardy, technologie, architekturę, integracje i ograniczenia infrastrukturalne niezbędne do realizacji rozwiązania."
   },
   {
     "category": "Scope i wymagania",
-    "word": "User Story",
-    "summary": "Krótki opis funkcjonalności z perspektywy użytkownika końcowego (np. \"Jako klient chcę...\"). Pomaga zespołowi skupić się na wartości, jaką funkcja daje człowiekowi, a nie tylko na technice. Jest podstawową jednostką pracy w zwinnych metodykach."
+    "entry": "User Story",
+    "definition": "Krótki opis potrzeby użytkownika zapisany z jego perspektywy, najczęściej w formacie: „Jako [rola] chcę [cel], aby [wartość]”. User Story koncentruje się na wartości biznesowej i stanowi podstawową jednostkę backlogu w Agile."
   },
   {
     "category": "Scope i wymagania",
-    "word": "Epic",
-    "summary": "Duża jednostka pracy (User Story), która jest zbyt obszerna, by zrealizować ją w jednej iteracji. Epiki są dzielone na mniejsze zadania podczas planowania. Pomagają w utrzymaniu porządku w backlogu na wysokim poziomie."
+    "entry": "Epic",
+    "definition": "Duży obszar funkcjonalny lub wysokopoziomowa inicjatywa obejmująca wiele powiązanych User Stories. Epic jest zbyt rozbudowany do realizacji w jednym sprincie i wymaga dekompozycji na mniejsze elementy."
   },
   {
     "category": "Scope i wymagania",
-    "word": "Feature",
-    "summary": "Funkcjonalność produktu, która dostarcza konkretną wartość użytkową. Składa się zazwyczaj z kilku powiązanych ze sobą User Stories. Jest to poziom opisu produktu zrozumiały zarówno dla biznesu, jak i technologii."
+    "entry": "Feature",
+    "definition": "Funkcjonalność produktu dostarczająca konkretną wartość biznesową lub użytkową. Feature zazwyczaj obejmuje zestaw User Stories realizujących określony cel biznesowy."
   },
   {
     "category": "Scope i wymagania",
-    "word": "Acceptance Criteria",
-    "summary": "Kryteria akceptacji, czyli warunki, które muszą być spełnione, by dana funkcja została uznana za gotową. Są ustalane przed rozpoczęciem pracy nad zadaniem. Służą jako podstawa do testów i finalnego odbioru przez klienta."
+    "entry": "Acceptance Criteria",
+    "definition": "Mierzalne warunki, które muszą zostać spełnione, aby User Story lub deliverable zostały zaakceptowane przez biznes, Product Ownera lub klienta. Acceptance Criteria stanowią podstawę testów i odbioru funkcjonalności."
   },
   {
     "category": "Scope i wymagania",
-    "word": "Definition of Done (DoD)",
-    "summary": "Definicja ukończenia, czyli lista standardów jakościowych dla każdego zadania (np. kod sprawdzony, testy napisane). Gwarantuje, że \"gotowe\" oznacza produkt w pełni przetestowany i wysokiej jakości. Jest wspólna dla całego zespołu i zapobiega nieporozumieniom."
+    "entry": "DoD",
+    "definition": "Definition of Done — wspólny dla zespołu zestaw kryteriów określających, kiedy zadanie uznaje się za ukończone. DoD może obejmować code review, testy, dokumentację, wdrożenie i spełnienie standardów jakości."
   },
   {
     "category": "Scope i wymagania",
-    "word": "Definition of Ready (DoR)",
-    "summary": "Definicja gotowości, określająca, kiedy zadanie jest wystarczająco dobrze opisane, by zespół mógł nad nim pracować. Chroni zespół przed braniem do sprintu zadań niejasnych lub zablokowanych. Zmniejsza ryzyko opóźnień wynikających z braku informacji w trakcie prac."
+    "entry": "DoR",
+    "definition": "Definition of Ready — zestaw warunków określających, kiedy backlog item jest wystarczająco przygotowany do rozpoczęcia prac. DoR minimalizuje ryzyko pracy nad niejasnymi lub niekompletnymi wymaganiami."
   },
   {
     "category": "Scope i wymagania",
-    "word": "Backlog",
-    "summary": "Rejestr wszystkich prac, które mogą zostać wykonane w projekcie, uporządkowany według priorytetów. Jest to żywy dokument, który zmienia się wraz z rozwojem wiedzy o produkcie. PM lub PO dba o to, by najważniejsze zadania były na samej górze."
+    "entry": "Backlog",
+    "definition": "Uporządkowana lista wszystkich zadań, wymagań, usprawnień i błędów związanych z projektem lub produktem. Backlog jest stale aktualizowany i priorytetyzowany zgodnie z wartością biznesową."
   },
   {
     "category": "Scope i wymagania",
-    "word": "Product Backlog",
-    "summary": "Całościowa lista wszystkich funkcji, zmian i poprawek planowanych dla produktu. Stanowi jedno źródło prawdy o tym, co ma zostać zbudowane. Za jego zawartość i priorytety odpowiada Product Owner."
+    "entry": "Product Backlog",
+    "definition": "Centralna lista wszystkich funkcjonalności, usprawnień, zmian i bugów planowanych dla produktu. Product Backlog jest zarządzany i priorytetyzowany przez Product Ownera."
   },
   {
     "category": "Scope i wymagania",
-    "word": "Sprint Backlog",
-    "summary": "Lista zadań wybranych z Product Backlogu do realizacji w bieżącej iteracji (sprincie). Jest planowany przez zespół deweloperski podczas spotkania planistycznego. Zespół zobowiązuje się do wykonania tych zadań do końca sprintu."
+    "entry": "Sprint Backlog",
+    "definition": "Zbiór backlog items wybranych przez zespół do realizacji w bieżącym sprincie wraz z planem wykonania prac potrzebnych do osiągnięcia Sprint Goal."
   },
   {
     "category": "Scope i wymagania",
-    "word": "Prioritization",
-    "summary": "Proces ustalania kolejności realizacji zadań na podstawie ich wartości biznesowej i ryzyka. Pomaga skupić siły zespołu na tym, co najważniejsze dla sukcesu projektu. Powinna być wykonywana regularnie, aby reagować na zmiany rynkowe."
+    "entry": "Prioritization",
+    "definition": "Proces ustalania kolejności realizacji zadań na podstawie wartości biznesowej, ryzyka, zależności, kosztu i wpływu na cele produktu lub projektu."
   },
   {
     "category": "Scope i wymagania",
-    "word": "MoSCoW Prioritization",
-    "summary": "Technika dzielenia zadań na kategorie: Must-have, Should-have, Could-have i Won't-have. Ułatwia podejmowanie decyzji o tym, co wejdzie do MVP, a co może poczekać. Jest prosta do zrozumienia dla interesariuszy biznesowych."
+    "entry": "MoSCoW Prioritization",
+    "definition": "Technika priorytetyzacji dzieląca wymagania na Must-have, Should-have, Could-have i Won’t-have. Pomaga definiować MVP oraz podejmować decyzje o zakresie projektu przy ograniczonych zasobach."
   },
   {
     "category": "Scope i wymagania",
-    "word": "Refinement / Grooming",
-    "summary": "Regularne spotkania zespołu w celu analizy, uszczegółowienia i wyceny zadań w backlogu. Dzięki temu zadania na szczycie listy są zawsze gotowe do realizacji (zgodne z DoR). Pomaga zespołowi lepiej zrozumieć nadchodzącą pracę."
+    "entry": "Refinement / Grooming",
+    "definition": "Regularny proces analizy, doprecyzowywania, dekompozycji i estymacji backlog items w celu przygotowania ich do realizacji w kolejnych sprintach."
   },
   {
     "category": "Scope i wymagania",
-    "word": "Change Control",
-    "summary": "Proces zarządzania wnioskami o zmianę w celu ochrony stabilności projektu. Każda propozycja zmiany musi przejść przez analizę wpływu i uzyskać oficjalną zgodę. Zapobiega to chaosowi i nieplanowanym kosztom."
+    "entry": "Change Control",
+    "definition": "Formalny proces zarządzania zmianami w projekcie obejmujący ocenę wpływu zmian na zakres, budżet, harmonogram, ryzyka i zasoby przed ich zatwierdzeniem."
   },
   {
     "category": "Scope i wymagania",
-    "word": "Traceability Matrix",
-    "summary": "Macierz śledzenia powiązań między wymaganiami a ich realizacją i testami. Pozwala upewnić się, że każde wymaganie zostało uwzględnione w projekcie i sprawdzone. Ułatwia analizę wpływu zmian na inne elementy systemu."
+    "entry": "Traceability Matrix",
+    "definition": "Macierz powiązań między wymaganiami, implementacją, testami i deliverables. Umożliwia śledzenie realizacji wymagań oraz analizę wpływu zmian na system."
   },
   {
     "category": "Scope i wymagania",
-    "word": "Use Case",
-    "summary": "Przypadek użycia opisujący interakcję między użytkownikiem (aktorem) a systemem. Skupia się na sekwencji kroków prowadzących do osiągnięcia konkretnego celu. Jest bardziej szczegółowy niż User Story i często używany w systemach złożonych."
+    "entry": "Use Case",
+    "definition": "Szczegółowy opis interakcji użytkownika lub systemu z aplikacją prowadzącej do osiągnięcia konkretnego celu biznesowego. Use Case definiuje scenariusze działania, kroki i wyjątki procesu."
   },
   {
     "category": "Scope i wymagania",
-    "word": "Persona",
-    "summary": "Archetyp typowego użytkownika systemu, pomagający zespołowi zrozumieć jego potrzeby i motywacje. Dzięki personom (np. \"Ania - księgowa\") łatwiej jest projektować intuicyjne interfejsy. Pomaga w podejmowaniu decyzji projektowych z perspektywy człowieka."
+    "entry": "Persona",
+    "definition": "Fikcyjny profil reprezentujący typowego użytkownika produktu wraz z jego potrzebami, celami, problemami i zachowaniami. Persony wspierają projektowanie UX oraz podejmowanie decyzji produktowych."
   },
   {
     "category": "Scope i wymagania",
-    "word": "MVP (Minimum Viable Product)",
-    "summary": "Wersja produktu z minimalnym zestawem funkcji, która pozwala na wypuszczenie go na rynek. Służy do szybkiego zebrania feedbacku od użytkowników przy minimalnym nakładzie kosztów. Pozwala zweryfikować założenia biznesowe przed zainwestowaniem w pełną wersję."
+    "entry": "MVP",
+    "definition": "Minimum Viable Product — minimalna wersja produktu zawierająca kluczowe funkcjonalności potrzebne do dostarczenia wartości użytkownikowi i zebrania feedbacku rynkowego przy minimalnym koszcie inwestycji."
   },
   {
     "category": "Role",
-    "word": "Project Manager (PM)",
-    "summary": "Osoba odpowiedzialna za planowanie, realizację i zamknięcie projektu. Koordynuje pracę zespołu, zarządza budżetem, ryzykiem i komunikacją z klientem. Jest rozliczany z sukcesu całego przedsięwzięcia."
+    "entry": "PM",
+    "definition": "Project Manager — osoba odpowiedzialna za planowanie, realizację, monitoring i zamknięcie projektu. Zarządza zakresem, harmonogramem, budżetem, ryzykiem, komunikacją i delivery zespołu."
   },
   {
     "category": "Role",
-    "word": "Program Manager",
-    "summary": "Zarządza grupą powiązanych projektów (programem), dbając o ich wspólną synergię. Skupia się na celach strategicznych i korzyściach biznesowych na wyższym poziomie. Wspiera PM-ów w rozwiązywaniu konfliktów między projektami."
+    "entry": "Program Manager",
+    "definition": "Osoba zarządzająca grupą powiązanych projektów w celu osiągnięcia wspólnych korzyści biznesowych i strategicznych. Koordynuje zależności, zasoby oraz ryzyka między projektami."
   },
   {
     "category": "Role",
-    "word": "Portfolio Manager",
-    "summary": "Osoba odpowiedzialna za selekcję i nadzór nad wszystkimi inicjatywami w organizacji. Dba o to, by projekty były zgodne ze strategią firmy i przynosiły najwyższy zwrot z inwestycji. Zarządza podziałem zasobów na poziomie korporacyjnym."
+    "entry": "Portfolio Manager",
+    "definition": "Osoba odpowiedzialna za zarządzanie portfolio projektów i programów organizacji, priorytetyzację inwestycji oraz alignment inicjatyw ze strategią biznesową firmy."
   },
   {
     "category": "Role",
-    "word": "Sponsor",
-    "summary": "Fundator projektu, który zapewnia niezbędne środki i wsparcie polityczne. Podejmuje kluczowe decyzje biznesowe i zatwierdza główne zmiany. Jest ostatecznym arbitrem w kwestiach priorytetów strategicznych."
+    "entry": "Sponsor",
+    "definition": "Osoba zapewniająca finansowanie, wsparcie biznesowe i strategiczny nadzór nad projektem. Sponsor zatwierdza kluczowe decyzje oraz odpowiada za utrzymanie business case projektu."
   },
   {
     "category": "Role",
-    "word": "Product Owner (PO)",
-    "summary": "Osoba odpowiedzialna za maksymalizację wartości produktu i zarządzanie backlogiem. Reprezentuje głos klienta i użytkowników wewnątrz zespołu. Decyduje o kolejności realizacji funkcji w oparciu o ich wartość biznesową."
+    "entry": "PO",
+    "definition": "Product Owner — rola odpowiedzialna za maksymalizację wartości produktu poprzez zarządzanie Product Backlogiem, priorytetyzacją wymagań i reprezentowanie interesów biznesu oraz użytkowników."
   },
   {
     "category": "Role",
-    "word": "Scrum Master",
-    "summary": "Wspiera zespół w stosowaniu metodyki Scrum i usuwa przeszkody blokujące pracę. Pełni rolę lidera służebnego (servant leader), dbając o zdrowie procesu i efektywność zespołu. Nie zarządza ludźmi, lecz procesem i kulturą pracy."
+    "entry": "Scrum Master",
+    "definition": "Facylitator procesu Scrum odpowiedzialny za wspieranie zespołu, usuwanie impedimentów oraz dbanie o przestrzeganie praktyk Agile i ciągłe doskonalenie sposobu pracy."
   },
   {
     "category": "Role",
-    "word": "Business Analyst (BA)",
-    "summary": "Łącznik między biznesem a technologią, odpowiedzialny za zbieranie i analizę wymagań. Przekłada potrzeby klienta na język zrozumiały dla deweloperów. Dba o to, by budowane rozwiązanie faktycznie rozwiązywało problem biznesowy."
+    "entry": "BA",
+    "definition": "Business Analyst — osoba odpowiedzialna za analizę potrzeb biznesowych, zbieranie wymagań oraz tłumaczenie oczekiwań interesariuszy na rozwiązania zrozumiałe dla zespołów technicznych."
   },
   {
     "category": "Role",
-    "word": "Technical Lead / Architect",
-    "summary": "Osoba odpowiedzialna za wizję techniczną i strukturę budowanego systemu. Podejmuje kluczowe decyzje o wyborze technologii i dba o jakość kodu. Wspiera zespół w rozwiązywaniu najtrudniejszych problemów programistycznych."
+    "entry": "Technical Lead / Architect",
+    "definition": "Lider techniczny odpowiedzialny za decyzje architektoniczne, jakość techniczną rozwiązania oraz wsparcie zespołu developerskiego w realizacji złożonych problemów technologicznych."
   },
   {
     "category": "Role",
-    "word": "Solution Architect",
-    "summary": "Projektuje całościowe rozwiązanie techniczne, dbając o integrację różnych systemów. Skupia się na tym, jak poszczególne elementy (np. mobile, backend, baza) współpracują ze sobą. Musi balansować między wymaganiami biznesowymi a możliwościami technologicznymi."
+    "entry": "Solution Architect",
+    "definition": "Architekt odpowiedzialny za projektowanie kompletnego rozwiązania technicznego obejmującego integracje, systemy, infrastrukturę i alignment wymagań biznesowych z architekturą techniczną."
   },
   {
     "category": "Role",
-    "word": "Enterprise Architect",
-    "summary": "Patrzy na technologię w skali całej firmy, dbając o spójność architektury we wszystkich systemach. Definiuje standardy technologiczne obowiązujące w organizacji. Pomaga uniknąć chaosu i dublowania rozwiązań technicznych w różnych działach."
+    "entry": "Enterprise Architect",
+    "definition": "Rola odpowiedzialna za spójność architektury technologicznej na poziomie całej organizacji, definiowanie standardów technologicznych oraz alignment systemów ze strategią firmy."
   },
   {
     "category": "Role",
-    "word": "Engineering Manager",
-    "summary": "Zarządza zespołem programistów od strony ludzkiej i zawodowej. Dba o rozwój kompetencji członków zespołu, rekrutację i kulturę pracy inżynierskiej. Współpracuje z PM-ami w celu zapewnienia odpowiedniego składu zespołów do projektów."
+    "entry": "Engineering Manager",
+    "definition": "Manager odpowiedzialny za rozwój ludzi, kompetencji technicznych, rekrutację oraz efektywność zespołów inżynierskich. Łączy zarządzanie ludźmi z dostarczaniem technologii."
   },
   {
     "category": "Role",
-    "word": "Team Lead",
-    "summary": "Lider zespołu operacyjnego, który łączy pracę techniczną z koordynacją ludzi. Pomaga w codziennym podziale zadań i wspiera mniej doświadczonych kolegów. Jest pierwszym punktem kontaktu w sprawach wewnątrz zespołu."
+    "entry": "Team Lead",
+    "definition": "Lider zespołu odpowiedzialny za codzienną koordynację pracy, wsparcie techniczne i organizacyjne oraz utrzymanie efektywności zespołu delivery."
   },
   {
     "category": "Role",
-    "word": "Developer",
-    "summary": "Programista odpowiedzialny za pisanie kodu i budowanie funkcjonalności. Realizuje zadania z backlogu zgodnie z przyjętymi standardami technicznymi. Aktywnie uczestniczy w planowaniu i szacowaniu pracochłonności zadań."
+    "entry": "Developer",
+    "definition": "Inżynier oprogramowania odpowiedzialny za implementację funkcjonalności, utrzymanie kodu, rozwiązywanie problemów technicznych oraz udział w projektowaniu i estymacji rozwiązań."
   },
   {
     "category": "Role",
-    "word": "QA / Tester",
-    "summary": "Osoba dbająca o jakość produktu poprzez wykrywanie błędów i weryfikację wymagań. Przygotowuje scenariusze testowe i przeprowadza testy manualne lub automatyczne. Jej rola jest kluczowa dla dostarczenia stabilnego i bezpiecznego systemu."
+    "entry": "QA / Tester",
+    "definition": "Osoba odpowiedzialna za zapewnienie jakości produktu poprzez planowanie i wykonywanie testów, identyfikację defectów oraz weryfikację zgodności rozwiązania z wymaganiami."
   },
   {
     "category": "Role",
-    "word": "UX/UI Designer",
-    "summary": "Odpowiada za wygląd (UI) i użyteczność (UX) produktu. Projektuje makiety, przeprowadza badania z użytkownikami i dba o to, by system był intuicyjny. Łączy estetykę z celami biznesowymi i technicznymi ograniczeniami."
+    "entry": "UX/UI Designer",
+    "definition": "Specjalista projektujący doświadczenia użytkownika i interfejsy aplikacji. Odpowiada za usability, user journey, wireframes, prototypy oraz wizualną spójność produktu."
   },
   {
     "category": "Role",
-    "word": "DevOps Engineer",
-    "summary": "Specjalista od automatyzacji procesów wdrażania oprogramowania i zarządzania infrastrukturą. Dba o to, by kod trafiał na serwery szybko, bezpiecznie i w sposób powtarzalny. Łączy świat programowania z utrzymaniem systemów."
+    "entry": "DevOps Engineer",
+    "definition": "Specjalista odpowiedzialny za automatyzację deploymentu, CI/CD, infrastrukturę, monitoring oraz stabilność środowisk i procesów dostarczania oprogramowania."
   },
   {
     "category": "Role",
-    "word": "SME (Subject Matter Expert)",
-    "summary": "Ekspert dziedzinowy posiadający głęboką wiedzę o konkretnym obszarze biznesowym. Pomaga zespołowi zrozumieć specyficzne procesy, np. prawo bankowe czy logistykę medyczną. Jego wsparcie jest niezbędne przy definiowaniu skomplikowanych reguł biznesowych."
+    "entry": "SME",
+    "definition": "Subject Matter Expert — ekspert dziedzinowy posiadający specjalistyczną wiedzę biznesową lub techniczną niezbędną do poprawnego zaprojektowania i wdrożenia rozwiązania."
   },
   {
     "category": "Role",
-    "word": "Team",
-    "summary": "Interdyscyplinarna grupa ludzi wspólnie pracujących nad osiągnięciem celu projektu. Dobry zespół charakteryzuje się wzajemnym zaufaniem i wspólną odpowiedzialnością za wynik. W Agile dąży się do tego, by zespoły były samoorganizujące się."
+    "entry": "Team",
+    "definition": "Grupa specjalistów współpracujących w celu realizacji wspólnego celu projektowego lub produktowego. Efektywny team posiada jasno określone role, odpowiedzialności i wspólną odpowiedzialność za delivery."
   },
   {
     "category": "Role",
-    "word": "Vendor / Supplier",
-    "summary": "Dostawca zewnętrzny dostarczający produkty lub usługi niezbędne do realizacji projektu. Może to być firma outsourcingowa, dostawca chmury lub producent sprzętu. Współpraca z nim opiera się na zapisach kontraktu i SoW."
+    "entry": "Vendor / Supplier",
+    "definition": "Zewnętrzny dostawca produktów, usług lub zasobów wspierających realizację projektu. Relacja z vendorem jest regulowana kontraktem, SLA i zakresem usług."
   },
   {
     "category": "Role",
-    "word": "Consultant",
-    "summary": "Ekspert zewnętrzny wynajęty do doradztwa w konkretnym wąskim zakresie. Dzieli się swoją wiedzą i doświadczeniem, aby pomóc organizacji rozwiązać specyficzny problem. Po wykonaniu zadania doradczego zazwyczaj opuszcza projekt."
+    "entry": "Consultant",
+    "definition": "Ekspert zewnętrzny dostarczający specjalistyczne doradztwo biznesowe, technologiczne lub procesowe w określonym obszarze projektu lub transformacji organizacyjnej."
   },
   {
     "category": "Role",
-    "word": "Resource Manager",
-    "summary": "Osoba odpowiedzialna za planowanie obłożenia i przydzielanie pracowników do różnych projektów. Dba o to, by nikt nie był przeciążony ani nie pozostawał bez zajęcia. Rozwiązuje konflikty o zasoby między różnymi PM-ami."
+    "entry": "Resource Manager",
+    "definition": "Osoba odpowiedzialna za planowanie alokacji zasobów, dostępności pracowników oraz optymalne wykorzystanie kompetencji między projektami i zespołami."
   },
   {
     "category": "Planowanie i harmonogram",
-    "word": "Roadmap",
-    "summary": "Jest to strategiczny, wysokopoziomowy plan, który wizualizuje cele i główne etapy rozwoju projektu w czasie. Nie skupia się na detalach, lecz na kierunku, w jakim zmierza produkt, co ułatwia komunikację z interesariuszami. Pomaga zespołowi zrozumieć szerszy kontekst ich codziennej pracy."
+    "entry": "Roadmap",
+    "definition": "Strategiczny, wysokopoziomowy plan pokazujący kierunek rozwoju produktu lub projektu w czasie. Roadmap prezentuje cele biznesowe, kluczowe inicjatywy, planowane releasy i priorytety, ale nie zawiera szczegółowych zadań technicznych. Służy do komunikacji z interesariuszami i synchronizacji działań biznesu, produktu, delivery oraz technologii."
   },
   {
     "category": "Planowanie i harmonogram",
-    "word": "Release Plan",
-    "summary": "Określa harmonogram udostępniania kolejnych wersji produktu lub kluczowych paczek funkcjonalności. Definiuje, jakie elementy z backlogu zostaną wdrożone w konkretnych terminach (np. kwartałach). Jest niezbędny dla koordynacji działań wdrożeniowych, marketingowych i szkoleniowych."
+    "entry": "Release Plan",
+    "definition": "Plan określający kiedy i jakie funkcjonalności zostaną dostarczone użytkownikom lub klientowi. Łączy backlog produktu z harmonogramem wdrożeń i zależnościami biznesowymi, technicznymi oraz operacyjnymi. Pomaga koordynować development, testy, deployment, marketing i szkolenia."
   },
   {
     "category": "Planowanie i harmonogram",
-    "word": "Iteration Plan",
-    "summary": "Szczegółowy plan prac na krótki okres, najczęściej trwający od tygodnia do miesiąca (np. sprint). Zawiera listę konkretnych zadań, które zespół deklaruje wykonać w tym czasie, aby osiągnąć cel iteracji. Pozwala na bieżące zarządzanie priorytetami i szybką reakcję na zmiany."
+    "entry": "Iteration Plan",
+    "definition": "Szczegółowy plan pracy zespołu na krótką iterację, np. sprint. Definiuje cel iteracji, zakres prac, priorytety oraz zadania realizowane przez zespół w określonym czasie. Umożliwia bieżące monitorowanie postępu i szybkie reagowanie na zmiany lub ryzyka."
   },
   {
     "category": "Planowanie i harmonogram",
-    "word": "WBS (Work Breakdown Structure)",
-    "summary": "Struktura podziału prac, która dekomponuje cały projekt na mniejsze, zarządzalne pakiety zadań. Każdy niższy poziom struktury dostarcza bardziej szczegółowy opis pracy potrzebnej do wytworzenia produktów końcowych. Jest to fundament do precyzyjnego szacowania kosztów, czasu i przypisywania odpowiedzialności."
+    "entry": "WBS",
+    "definition": "WBS (Work Breakdown Structure) to hierarchiczny podział projektu na mniejsze, łatwiejsze do zarządzania elementy pracy. Pomaga określić pełny zakres projektu, przypisać odpowiedzialności oraz przygotować harmonogram, budżet i estymacje. Każdy element WBS powinien mieć jasno zdefiniowany rezultat i właściciela."
   },
   {
     "category": "Planowanie i harmonogram",
-    "word": "Task / Subtask",
-    "summary": "Zadanie i podzadanie to podstawowe jednostki pracy przypisane do członków zespołu. Zadanie definiuje konkretny wynik do osiągnięcia, a podzadania pozwalają na rozbicie skomplikowanych czynności na prostsze kroki. Ich realizacja jest monitorowana codziennie w celu oceny postępów prac."
+    "entry": "Task / Subtask",
+    "definition": "Task to pojedyncze zadanie prowadzące do dostarczenia konkretnego rezultatu, a Subtask to jego bardziej szczegółowy element. Zadania są przypisywane do członków zespołu, estymowane i monitorowane pod kątem postępu. Rozbijanie pracy na mniejsze elementy zwiększa przewidywalność i kontrolę realizacji."
   },
   {
     "category": "Planowanie i harmonogram",
-    "word": "Estimate / Effort Estimation",
-    "summary": "Proces określania zasobów, czasu lub kosztów potrzebnych do wykonania zadania. Szacowanie pracochłonności pozwala na realistyczne planowanie harmonogramu i budżetu. W zespołach zwinnych często wykonuje się je wspólnie, aby uwzględnić różne perspektywy techniczne."
+    "entry": "Estimate / Effort Estimation",
+    "definition": "Proces szacowania czasu, kosztu lub pracochłonności potrzebnej do wykonania zadania lub projektu. Estymacje pomagają planować budżet, harmonogram i capacity zespołu. W Agile często wykorzystuje się relative estimation, np. Story Points lub Planning Poker."
   },
   {
     "category": "Planowanie i harmonogram",
-    "word": "Capacity Planning",
-    "summary": "Proces określania rzeczywistej dostępności zespołu do pracy w danym okresie. Uwzględnia urlopy, święta oraz czas potrzebny na inne aktywności poza projektem. Pozwala uniknąć przeciążenia zespołu i deklarowania niemożliwych do dotrzymania terminów."
+    "entry": "Capacity Planning",
+    "definition": "Proces określania realnej dostępności zespołu do realizacji pracy w danym okresie. Uwzględnia urlopy, święta, spotkania, wsparcie operacyjne oraz poziom obciążenia pracowników. Capacity Planning pomaga unikać przeciążenia zespołu i nierealistycznych commitów sprintowych."
   },
   {
     "category": "Planowanie i harmonogram",
-    "word": "Resource Planning / Allocation",
-    "summary": "Planowanie i przydzielanie zasobów (ludzkich, sprzętowych, finansowych) do konkretnych zadań. Dba o to, aby odpowiednie osoby z właściwymi kompetencjami były dostępne w wymaganym czasie. Efektywna alokacja minimalizuje przestoje i konflikty o zasoby między projektami."
+    "entry": "Resource Planning / Allocation",
+    "definition": "Planowanie i przydzielanie zasobów do projektów lub zadań na podstawie kompetencji, dostępności i priorytetów biznesowych. Obejmuje ludzi, budżet, sprzęt oraz środowiska techniczne. Efektywna alokacja minimalizuje konflikty o zasoby i zwiększa wykorzystanie zespołu."
   },
   {
     "category": "Planowanie i harmonogram",
-    "word": "Utilization",
-    "summary": "Wskaźnik określający, jak duża część czasu pracy zasobu jest poświęcona na zadania projektowe. Wysoka utylizacja oznacza efektywne wykorzystanie budżetu, ale zbyt wysoka może prowadzić do wypalenia zespołu i spadku jakości. Jest to kluczowy parametr dla managerów operacyjnych."
+    "entry": "Utilization",
+    "definition": "Wskaźnik pokazujący, jaka część dostępnego czasu pracownika jest wykorzystywana na pracę projektową lub billable work. Wysoka utilization zwiększa efektywność finansową, ale zbyt wysoka prowadzi do spadku jakości, przeciążenia i wypalenia zespołu. Jest często monitorowana w software house’ach i consultingu."
   },
   {
     "category": "Planowanie i harmonogram",
-    "word": "Gantt Chart",
-    "summary": "Wykres słupkowy służący do wizualizacji harmonogramu projektu w czasie. Pokazuje daty rozpoczęcia i zakończenia zadań oraz zależności między nimi. Jest to jedno z najpopularniejszych narzędzi do monitorowania ścieżki projektu w tradycyjnym podejściu."
+    "entry": "Gantt Chart",
+    "definition": "Wizualny harmonogram projektu pokazujący zadania, terminy, zależności i postęp prac na osi czasu. Ułatwia identyfikację ścieżki krytycznej, opóźnień oraz kolizji między zadaniami. Jest szeroko stosowany w projektach waterfall i środowiskach enterprise."
   },
   {
     "category": "Planowanie i harmonogram",
-    "word": "Dependency",
-    "summary": "Zależność określająca relację między zadaniami, np. jedno zadanie nie może się zacząć, dopóki inne się nie skończy. Identyfikacja zależności jest kluczowa dla uniknięcia blokad w pracach zespołu. Zarządzanie nimi pozwala na optymalne ustawienie kolejności zadań w harmonogramie."
+    "entry": "Dependency",
+    "definition": "Relacja między zadaniami lub zespołami, w której wykonanie jednego elementu zależy od ukończenia innego. Dependencies mogą blokować postęp projektu i wpływać na harmonogram lub release plan. Zarządzanie zależnościami jest kluczowe w dużych projektach wielozespołowych."
   },
   {
     "category": "Planowanie i harmonogram",
-    "word": "Critical Path",
-    "summary": "Ścieżka krytyczna to najdłuższy ciąg zależnych od siebie zadań, który determinuje minimalny czas trwania projektu. Opóźnienie jakiegokolwiek zadania na tej ścieżce bezpośrednio przesuwa datę zakończenia całego przedsięwzięcia. PM musi skupiać szczególną uwagę na monitorowaniu tych właśnie elementów."
+    "entry": "Critical Path",
+    "definition": "Najdłuższa sekwencja zależnych zadań określająca minimalny czas potrzebny na ukończenie projektu. Opóźnienie któregokolwiek zadania na ścieżce krytycznej opóźnia cały projekt. Analiza Critical Path pomaga PM-owi priorytetyzować monitoring i działania naprawcze."
   },
   {
     "category": "Planowanie i harmonogram",
-    "word": "Milestone Plan",
-    "summary": "Plan oparty na kamieniach milowych, skupiający się na najważniejszych punktach kontrolnych projektu. Pozwala na szybką ocenę statusu bez wchodzenia w szczegóły operacyjne. Jest często używany do raportowania postępów zarządowi lub klientowi."
+    "entry": "Milestone Plan",
+    "definition": "Plan oparty na kluczowych punktach kontrolnych projektu zamiast szczegółowych tasków. Milestones reprezentują ważne osiągnięcia, decyzje lub zakończenie etapów projektu. Taki plan jest często wykorzystywany w raportowaniu do klienta, zarządu i sponsorów."
   },
   {
     "category": "Planowanie i harmonogram",
-    "word": "Schedule Baseline",
-    "summary": "Zatwierdzona wersja harmonogramu, która służy jako punkt odniesienia do mierzenia postępów. Porównanie aktualnego stanu prac z linią bazową pozwala wykryć opóźnienia na wczesnym etapie. Wszelkie istotne zmiany w projekcie mogą wymagać aktualizacji tego dokumentu."
+    "entry": "Schedule Baseline",
+    "definition": "Oficjalnie zatwierdzona wersja harmonogramu projektu używana jako punkt odniesienia do pomiaru postępów. Porównanie aktualnego statusu z baseline pozwala wykrywać opóźnienia i analizować odchylenia. Zmiana Schedule Baseline wymaga formalnego procesu change control."
   },
   {
     "category": "Planowanie i harmonogram",
-    "word": "Float / Slack",
-    "summary": "Rezerwa czasowa (luz), o jaką można opóźnić zadanie bez wpływu na datę zakończenia projektu. Zadania na ścieżce krytycznej mają zazwyczaj luz równy zero. Znajomość luzu pozwala na elastyczniejsze zarządzanie zasobami w sytuacjach awaryjnych."
+    "entry": "Float / Slack",
+    "definition": "Rezerwa czasowa określająca, o ile można opóźnić zadanie bez wpływu na datę zakończenia projektu lub kolejnych zadań. Zadania na ścieżce krytycznej mają zazwyczaj zero float. Analiza slack pomaga PM-owi optymalizować harmonogram i zarządzać ryzykiem opóźnień."
   },
   {
     "category": "Planowanie i harmonogram",
-    "word": "Lead Time / Cycle Time",
-    "summary": "Lead Time to czas od zgłoszenia zapotrzebowania na funkcję do jej dostarczenia klientowi. Cycle Time to czas od rozpoczęcia faktycznej pracy nad zadaniem do jego zakończenia. Oba wskaźniki są kluczowe w metodologii Kanban do optymalizacji przepływu pracy."
+    "entry": "Lead Time / Cycle Time",
+    "definition": "Lead Time to całkowity czas od zgłoszenia potrzeby do dostarczenia rozwiązania klientowi. Cycle Time mierzy czas od rozpoczęcia pracy nad zadaniem do jego ukończenia. Oba wskaźniki służą do mierzenia efektywności procesu delivery i są kluczowe w Kanban oraz Lean."
   },
   {
     "category": "Planowanie i harmonogram",
-    "word": "Timeline",
-    "summary": "Prosta wizualizacja zdarzeń projektowych ułożonych w porządku chronologicznym. Pomaga w szybkim zrozumieniu sekwencji nadchodzących wydarzeń i terminów. Jest mniej sformalizowana niż wykres Gantta, co czyni ją idealną do prezentacji biznesowych."
+    "entry": "Timeline",
+    "definition": "Chronologiczna wizualizacja kluczowych wydarzeń, terminów i etapów projektu. Timeline pomaga szybko zrozumieć przebieg projektu bez zagłębiania się w szczegółowy harmonogram. Jest często używany w prezentacjach dla biznesu i managementu."
   },
   {
     "category": "Planowanie i harmonogram",
-    "word": "Burndown / Burnup Chart",
-    "summary": "Wykresy służące do monitorowania postępów w Agile. Burndown pokazuje, ile pracy pozostało do końca iteracji, natomiast Burnup wizualizuje całkowitą ilość wykonanej pracy na tle całego zakresu. Pozwalają one zespołowi przewidzieć, czy zdąży zrealizować plan przed końcem sprintu."
+    "entry": "Burndown / Burnup Chart",
+    "definition": "Wykresy Agile służące do monitorowania postępu prac w sprincie lub release. Burndown pokazuje ilość pozostałej pracy, a Burnup pokazuje ilość pracy ukończonej względem pełnego scope’u. Pomagają zespołowi przewidywać ryzyko niedowiezienia zakresu na czas."
   },
   {
     "category": "Budżet i finanse",
-    "word": "Budget / BAC (Budget at Completion)",
-    "summary": "Całkowity budżet zaplanowany na realizację całego projektu. Stanowi limit finansowy, w ramach którego PM musi dostarczyć umówiony zakres. Jest fundamentem do obliczania efektywności kosztowej w trakcie trwania prac."
+    "entry": "Budget / BAC",
+    "definition": "BAC (Budget at Completion) to całkowity zatwierdzony budżet projektu. Określa maksymalny koszt realizacji uzgodnionego zakresu i stanowi punkt odniesienia dla kontroli finansowej. PM monitoruje wykorzystanie budżetu w celu unikania overrunów."
   },
   {
     "category": "Budżet i finanse",
-    "word": "CAPEX / OPEX",
-    "summary": "Podział wydatków na inwestycyjne oraz operacyjne. To rozróżnienie jest kluczowe dla księgowości i rozliczeń podatkowych firmy. Sposób kategoryzacji wydatków wpływa na wynik finansowy organizacji w danym roku."
+    "entry": "CAPEX / OPEX",
+    "definition": "CAPEX (Capital Expenditure) oznacza wydatki inwestycyjne związane z tworzeniem lub zakupem aktywów długoterminowych, a OPEX (Operational Expenditure) to koszty bieżącej działalności operacyjnej. Podział wpływa na księgowość, podatki i sposób finansowania projektów. W IT CAPEX często dotyczy wdrożeń, a OPEX utrzymania i supportu."
   },
   {
     "category": "Budżet i finanse",
-    "word": "Cost Baseline",
-    "summary": "Zatwierdzony i rozłożony w czasie budżet projektu, bez uwzględnienia rezerw zarządzania. Służy do mierzenia i monitorowania wydatków w stosunku do planu. Porównanie faktycznych kosztów z linią bazową pozwala na wczesne wykrycie ryzyk finansowych."
+    "entry": "Cost Baseline",
+    "definition": "Zatwierdzony budżet projektu rozłożony w czasie, używany do monitorowania rzeczywistych wydatków. Pozwala porównywać planned cost z actual cost i identyfikować przekroczenia budżetu. Jest podstawowym elementem kontroli finansowej projektu."
   },
   {
     "category": "Budżet i finanse",
-    "word": "EAC (Estimate at Completion)",
-    "summary": "Prognozowany całkowity koszt projektu w momencie jego zakończenia, obliczany na podstawie dotychczasowych wyników. Pozwala odpowiedzieć na pytanie: \"Ile faktycznie wydamy, jeśli utrzymamy obecne tempo pracy?\". Jest to kluczowy wskaźnik dla sponsora projektu."
+    "entry": "EAC",
+    "definition": "EAC (Estimate at Completion) to prognozowany całkowity koszt projektu na moment jego zakończenia. Jest wyliczany na podstawie aktualnych wyników finansowych i tempa realizacji prac. Pozwala sponsorom ocenić ryzyko przekroczenia budżetu."
   },
   {
     "category": "Budżet i finanse",
-    "word": "ETC (Estimate to Complete)",
-    "summary": "Szacowany koszt potrzebny do dokończenia pozostałych prac w projekcie. Nie uwzględnia wydatków już poniesionych, skupiając się tylko na przyszłości. Pomaga ocenić, czy pozostałe w budżecie środki są wystarczające do zamknięcia projektu."
+    "entry": "ETC",
+    "definition": "ETC (Estimate to Complete) określa przewidywany koszt ukończenia pozostałych prac projektowych. Nie uwzględnia kosztów już poniesionych. Pomaga ocenić, ile dodatkowego budżetu będzie potrzebne do zamknięcia projektu."
   },
   {
     "category": "Budżet i finanse",
-    "word": "VAC (Variance at Completion)",
-    "summary": "Różnica między zaplanowanym budżetem a prognozowanym kosztem końcowym. Dodatni wynik oznacza oszczędności, natomiast ujemny sygnalizuje przewidywane przekroczenie budżetu. Informuje o skali problemu finansowego, z jakim może mierzyć się projekt."
+    "entry": "VAC",
+    "definition": "VAC (Variance at Completion) to różnica między pierwotnym budżetem projektu a prognozowanym kosztem końcowym. Ujemny VAC oznacza przewidywane przekroczenie budżetu, a dodatni oszczędności. Jest kluczowym wskaźnikiem dla kontroli finansowej i forecastingu."
   },
   {
     "category": "Budżet i finanse",
-    "word": "Contingency / Management Reserve",
-    "summary": "Rezerwy finansowe na nieprzewidziane zdarzenia. Contingency Reserve dotyczy zidentyfikowanych ryzyk, natomiast Management Reserve to środki na zdarzenia całkowicie nieprzewidziane. Zarządzanie rezerwami chroni projekt przed nagłym brakiem płynności."
+    "entry": "Contingency / Management Reserve",
+    "definition": "Contingency Reserve to budżet przeznaczony na znane ryzyka projektowe, a Management Reserve na nieprzewidziane zdarzenia i unknown unknowns. Rezerwy zwiększają bezpieczeństwo finansowe projektu i pozwalają reagować na problemy bez natychmiastowego eskalowania budżetu."
   },
   {
     "category": "Budżet i finanse",
-    "word": "CPI (Cost Performance Index)",
-    "summary": "Wskaźnik efektywności kosztowej, który mówi, jaką wartość prac wypracowano za każdą wydaną złotówkę. Wynik powyżej 1.0 oznacza, że projekt jest realizowany taniej niż planowano. Jest to jeden z najważniejszych parametrów w metodzie wartości wypracowanej."
+    "entry": "CPI",
+    "definition": "CPI (Cost Performance Index) mierzy efektywność kosztową projektu i pokazuje relację między wartością wykonanej pracy a rzeczywistym kosztem. CPI powyżej 1 oznacza realizację poniżej budżetu, a poniżej 1 przekroczenie kosztów. Jest podstawowym wskaźnikiem w Earned Value Management."
   },
   {
     "category": "Budżet i finanse",
-    "word": "ROI (Return on Investment)",
-    "summary": "Wskaźnik rentowności, który mierzy opłacalność inwestycji w projekt. Oblicza się go jako stosunek zysków netto do poniesionych nakładów. Pomaga biznesowi zdecydować, czy dany projekt w ogóle powinien zostać uruchomiony."
+    "entry": "ROI",
+    "definition": "ROI (Return on Investment) to wskaźnik rentowności inwestycji pokazujący, ile zysku generuje projekt względem poniesionych kosztów. Służy do oceny opłacalności inicjatyw biznesowych i priorytetyzacji inwestycji. Wyższy ROI oznacza większą wartość biznesową projektu."
   },
   {
     "category": "Budżet i finanse",
-    "word": "TCO (Total Cost of Ownership)",
-    "summary": "Całkowity koszt posiadania produktu, obejmujący nie tylko jego budowę, ale także późniejsze utrzymanie, wsparcie i utylizację. Pozwala na ocenę realnego obciążenia finansowego dla firmy w długim terminie. Często rozwiązanie tanie w budowie okazuje się bardzo drogie w eksploatacji."
+    "entry": "TCO",
+    "definition": "TCO (Total Cost of Ownership) oznacza całkowity koszt posiadania rozwiązania w całym jego cyklu życia. Obejmuje koszty wdrożenia, utrzymania, supportu, infrastruktury, licencji i rozwoju. TCO pomaga podejmować bardziej świadome decyzje zakupowe i technologiczne."
   },
   {
     "category": "Budżet i finanse",
-    "word": "T&M (Time & Materials)",
-    "summary": "Model rozliczeń, w którym klient płaci za faktycznie przepracowany czas i zużyte materiały. Zapewnia dużą elastyczność w zarządzaniu zakresem, ale przenosi ryzyko finansowe na klienta. Jest powszechnie stosowany w projektach zwinnych, gdzie zakres ewoluuje."
+    "entry": "T&M",
+    "definition": "T&M (Time & Materials) to model rozliczeń, w którym klient płaci za rzeczywiście przepracowany czas i wykorzystane zasoby. Zapewnia elastyczność w zmieniającym się zakresie projektu, ale utrudnia przewidzenie finalnego kosztu. Jest popularny w Agile i consultingu."
   },
   {
     "category": "Budżet i finanse",
-    "word": "Fixed Price",
-    "summary": "Model rozliczeń ze stałą ceną za z góry zdefiniowany zakres prac. Ryzyko przekroczenia kosztów spoczywa na dostawcy, co zazwyczaj wiąże się z wyższą ceną wyjściową. Każda zmiana zakresu w tym modelu wymaga formalnego i płatnego aneksowania umowy."
+    "entry": "Fixed Price",
+    "definition": "Model kontraktowy ze z góry ustaloną ceną za określony zakres projektu. Ryzyko przekroczenia kosztów spoczywa głównie na dostawcy, dlatego wymaga bardzo precyzyjnego scope’u i change managementu. Najlepiej sprawdza się przy stabilnych wymaganiach."
   },
   {
     "category": "Budżet i finanse",
-    "word": "Retainer / Unit Rate",
-    "summary": "Retainer to stała, cykliczna opłata za gotowość zespołu lub określoną pulę godzin. Unit Rate to stała stawka za konkretną jednostkę pracy, np. za jedną napisaną stronę dokumentacji. Oba modele pozwalają na łatwiejsze planowanie przepływów pieniężnych."
+    "entry": "Retainer / Unit Rate",
+    "definition": "Retainer to stała opłata za dostępność zespołu lub określoną liczbę godzin w danym okresie. Unit Rate oznacza stałą cenę za konkretną jednostkę pracy lub usługę. Oba modele pomagają przewidywać koszty i stabilizować współpracę z klientem."
   },
   {
     "category": "Budżet i finanse",
-    "word": "Invoice / Purchase Order (PO)",
-    "summary": "PO to dokument zamówienia wystawiany przez klienta, będący podstawą do rezerwacji budżetu. Invoice to dokument żądania płatności po wykonaniu usługi lub dostarczeniu towaru. Prawidłowy obieg tych dokumentów jest niezbędny do zachowania dyscypliny finansowej."
+    "entry": "Invoice / PO",
+    "definition": "PO (Purchase Order) to formalne zamówienie klienta zatwierdzające zakup usług lub produktów, a Invoice to faktura wystawiana za zrealizowaną pracę. PO jest często wymagane przed rozpoczęciem prac lub wystawieniem faktury. Prawidłowy obieg tych dokumentów jest kluczowy dla rozliczeń i cash flow."
   },
   {
     "category": "Budżet i finanse",
-    "word": "Burn Rate",
-    "summary": "Tempo, w jakim projekt zużywa dostępny budżet. Pomaga przewidzieć, kiedy środki finansowe zostaną wyczerpane, jeśli tempo prac się nie zmieni. Jest szczególnie istotne w startupach i projektach o ograniczonym finansowaniu zewnętrznym."
+    "entry": "Burn Rate",
+    "definition": "Wskaźnik pokazujący tempo zużywania budżetu projektu lub środków finansowych organizacji. Pomaga przewidywać, jak długo projekt może być finansowany przy obecnym poziomie wydatków. Jest szczególnie istotny w startupach i projektach finansowanych inwestycyjnie."
   },
   {
     "category": "Budżet i finanse",
-    "word": "Financial Tracking",
-    "summary": "Ciągły proces monitorowania wydatków, faktur i prognoz finansowych w projekcie. Pozwala na bieżąco porównywać faktyczne koszty z zaplanowaną linią bazową. Dzięki temu PM może szybko reagować na wszelkie anomalie finansowe."
+    "entry": "Financial Tracking",
+    "definition": "Proces bieżącego monitorowania budżetu, kosztów, forecastów, faktur i płatności projektowych. Pozwala szybko wykrywać odchylenia finansowe oraz podejmować działania korygujące. Jest jednym z podstawowych obowiązków PM-a i Delivery Managera."
   },
   {
     "category": "Kontrola i raportowanie",
-    "word": "KPI (Key Performance Indicator)",
-    "summary": "Kluczowy wskaźnik efektywności, który służy do pomiaru sukcesu w realizacji celów operacyjnych. Powinien być konkretny, mierzalny i regularnie monitorowany. Przykłady to liczba błędów na produkcji czy czas odpowiedzi systemu."
+    "entry": "KPI",
+    "definition": "KPI (Key Performance Indicator) to mierzalny wskaźnik służący do oceny efektywności procesów, zespołów lub projektów. KPI powinien być konkretny, biznesowo istotny i regularnie monitorowany. Przykłady to velocity, uptime, NPS lub liczba defektów."
   },
   {
     "category": "Kontrola i raportowanie",
-    "word": "OKR (Objectives and Key Results)",
-    "summary": "Metoda wyznaczania celów i mierzalnych kluczowych wyników, które prowadzą do ich osiągnięcia. W przeciwieństwie do KPI, OKR-y są bardziej ambitne i skupione na zmianie oraz rozwoju, a nie tylko na utrzymaniu status quo. Pomagają w silnym powiązaniu pracy zespołów ze strategią firmy."
+    "entry": "OKR",
+    "definition": "OKR (Objectives and Key Results) to framework do definiowania ambitnych celów oraz mierzalnych rezultatów potwierdzających ich osiągnięcie. Objective opisuje kierunek lub zmianę biznesową, a Key Results konkretne mierniki sukcesu. OKR-y pomagają synchronizować działania zespołów ze strategią organizacji."
   },
   {
     "category": "Kontrola i raportowanie",
-    "word": "Dashboard",
-    "summary": "Interaktywny pulpit menedżerski prezentujący najważniejsze dane i wskaźniki projektu w formie graficznej. Pozwala na błyskawiczną ocenę kondycji projektu bez konieczności czytania długich raportów tekstowych. Jest to główne narzędzie do monitorowania postępów w czasie rzeczywistym."
+    "entry": "Dashboard",
+    "definition": "Wizualny panel prezentujący kluczowe dane projektowe, operacyjne lub biznesowe w czasie rzeczywistym. Dashboard agreguje KPI, statusy, trendy i alerty w jednym miejscu. Ułatwia szybkie podejmowanie decyzji przez management i interesariuszy."
   },
   {
     "category": "Kontrola i raportowanie",
-    "word": "Status Report (Weekly/Monthly)",
-    "summary": "Regularny dokument podsumowujący postępy, kluczowe wydarzenia, ryzyka i plany na kolejny okres. Raporty tygodniowe skupiają się na operacjach, natomiast miesięczne na trendach i finansach. Stanowią oficjalny ślad z realizacji prac i są dystrybuowane do interesariuszy."
+    "entry": "Status Report",
+    "definition": "Regularny raport podsumowujący aktualny status projektu, postępy, ryzyka, problemy, budżet i plan kolejnych działań. Jest podstawowym narzędziem komunikacji z klientem, managementem i sponsorami. Dobry status report powinien być zwięzły, aktualny i oparty na danych."
   },
   {
     "category": "Kontrola i raportowanie",
-    "word": "RAID Log",
-    "summary": "Centralny rejestr służący do zarządzania Ryzykami, Problemami, Założeniami i Zależnościami. Pomaga PM-owi utrzymać kontrolę nad niepewnością i zapewnia, że żaden ważny czynnik wpływający na projekt nie zostanie pominięty. Jest regularnie przeglądany podczas spotkań statusowych."
+    "entry": "RAID Log",
+    "definition": "RAID Log to centralny rejestr Risks, Assumptions, Issues i Dependencies w projekcie. Pomaga PM-owi monitorować czynniki wpływające na sukces projektu i planować działania mitigacyjne. Jest regularnie aktualizowany podczas statusów i governance meetings."
   },
   {
     "category": "Kontrola i raportowanie",
-    "word": "Action / Decision Log",
-    "summary": "Rejestr podjętych decyzji oraz zadań do wykonania wynikających ze spotkań. Zapobiega zapominaniu o ustaleniach i pozwala śledzić, kto i kiedy odpowiada za konkretne działanie. Stanowi ważne archiwum tego, dlaczego projekt potoczył się w dany sposób."
+    "entry": "Action / Decision Log",
+    "definition": "Rejestr decyzji oraz działań ustalonych podczas spotkań projektowych. Zawiera ownerów, terminy realizacji i status wykonania. Zapewnia transparentność, accountability i historię kluczowych decyzji projektowych."
   },
   {
     "category": "Kontrola i raportowanie",
-    "word": "EV / PV / AC",
-    "summary": "Podstawowe parametry metody Earned Value Management. PV to wartość zaplanowana, AC to koszt rzeczywisty, a EV to wartość prac faktycznie wykonanych. Ich porównanie pozwala precyzyjnie określić, czy projekt jest spóźniony lub przepłacony."
+    "entry": "EV / PV / AC",
+    "definition": "EV (Earned Value) to wartość wykonanej pracy, PV (Planned Value) to wartość zaplanowanej pracy, a AC (Actual Cost) to rzeczywisty koszt wykonania. Porównanie tych wskaźników pozwala mierzyć efektywność kosztową i harmonogramową projektu. Są podstawą Earned Value Management."
   },
   {
     "category": "Kontrola i raportowanie",
-    "word": "SPI / CPI",
-    "summary": "Wskaźniki efektywności odpowiednio harmonogramu i kosztów. Wynik poniżej 1.0 dla któregokolwiek z nich jest sygnałem alarmowym wymagającym interwencji PM-a. Pozwalają one na obiektywną ocenę kondycji projektu niezależnie od jego skali."
+    "entry": "SPI / CPI",
+    "definition": "SPI (Schedule Performance Index) mierzy efektywność realizacji harmonogramu, a CPI (Cost Performance Index) efektywność kosztową projektu. Wartości poniżej 1 oznaczają odpowiednio opóźnienia lub przekroczenie budżetu. Oba wskaźniki są kluczowe w raportowaniu projektowym."
   },
   {
     "category": "Kontrola i raportowanie",
-    "word": "Forecast",
-    "summary": "Prognoza przyszłych wyników projektu na podstawie danych historycznych. Może dotyczyć daty zakończenia, kosztów końcowych lub jakości. Pomaga interesariuszom przygotować się na ewentualne odchylenia od pierwotnego planu."
+    "entry": "Forecast",
+    "definition": "Prognoza przyszłego stanu projektu oparta na aktualnych danych i trendach. Może dotyczyć terminu zakończenia, kosztów, velocity lub ryzyka. Forecasting pozwala wcześniej identyfikować problemy i podejmować działania zapobiegawcze."
   },
   {
     "category": "Kontrola i raportowanie",
-    "word": "Variance Analysis",
-    "summary": "Analiza odchyleń, czyli badanie różnic między tym, co zaplanowano, a tym, co faktycznie się wydarzyło. Ma na celu zrozumienie przyczyn opóźnień lub przekroczeń budżetu. Wyniki analizy są podstawą do wdrażania działań naprawczych."
+    "entry": "Variance Analysis",
+    "definition": "Analiza odchyleń między planem a rzeczywistymi wynikami projektu w zakresie czasu, kosztów lub jakości. Pomaga identyfikować przyczyny problemów i określać działania korygujące. Jest podstawowym elementem project control i governance."
   },
   {
     "category": "Kontrola i raportowanie",
-    "word": "Health Check / Audit",
-    "summary": "Okresowe sprawdzenie projektu przez niezależną osobę lub zespół w celu oceny zgodności z procedurami i standardami jakości. Health Check jest zazwyczaj mniej formalny i ma charakter doradczy, natomiast Audit to oficjalna kontrola. Oba procesy pomagają w utrzymaniu wysokiej jakości zarządzania."
+    "entry": "Health Check / Audit",
+    "definition": "Health Check to przegląd kondycji projektu pod kątem procesów, ryzyk i efektywności delivery, natomiast Audit to formalna kontrola zgodności z procedurami lub regulacjami. Oba działania pomagają wykrywać problemy zanim wpłyną krytycznie na projekt."
   },
   {
     "category": "Kontrola i raportowanie",
-    "word": "RAG Status (Traffic Light)",
-    "summary": "System raportowania wykorzystujący kolory: Zielony, Żółty i Czerwony. Pozwala na szybką priorytetyzację uwagi managerów najwyższego szczebla."
+    "entry": "RAG Status",
+    "definition": "RAG (Red, Amber, Green) to system raportowania statusu projektu za pomocą kolorów. Green oznacza brak istotnych zagrożeń, Amber ryzyko wymagające uwagi, a Red krytyczne problemy wpływające na projekt. Pozwala managementowi szybko identyfikować obszary wymagające interwencji."
   },
   {
     "category": "Kontrola i raportowanie",
-    "word": "Compliance",
-    "summary": "Zapewnienie, że projekt i jego produkty są zgodne z obowiązującym prawem, regulacjami branżowymi oraz politykami wewnętrznymi firmy. Jest szczególnie istotne w sektorach takich jak bankowość czy medycyna. Brak compliance może prowadzić do wysokich kar finansowych i wstrzymania projektu."
+    "entry": "Compliance",
+    "definition": "Zapewnienie zgodności projektu, produktu i procesów z regulacjami prawnymi, standardami branżowymi oraz politykami organizacji. Compliance obejmuje m.in. bezpieczeństwo danych, audyty, licencje i wymagania regulatorów. Brak zgodności może prowadzić do kar finansowych, reputacyjnych i prawnych."
   },
   {
     "category": "Kontrola i raportowanie",
-    "word": "Lessons Learned Register",
-    "summary": "Rejestr wniosków wyciągniętych z sukcesów i porażek w trakcie trwania projektu. Dokumentuje, co warto powtórzyć, a czego unikać w przyszłości. Wiedza ta jest przekazywana do innych zespołów, aby cała organizacja mogła się doskonalić."
+    "entry": "Lessons Learned Register",
+    "definition": "Repozytorium wiedzy zawierające wnioski z sukcesów, błędów i problemów napotkanych podczas projektu. Dokumentuje dobre praktyki oraz obszary wymagające poprawy. Lessons Learned pomagają organizacji zwiększać dojrzałość projektową i unikać powtarzania tych samych błędów."
+  },
+  {
+    "category": "Kontrola i raportowanie",
+    "entry": "KPI",
+    "definition": "Key Performance Indicator – kluczowy wskaźnik efektywności służący do mierzenia realizacji celów biznesowych lub operacyjnych. KPI powinien być mierzalny, powiązany ze strategią i regularnie monitorowany. Przykłady: uptime systemu, liczba błędów produkcyjnych, SLA, conversion rate."
+  },
+  {
+    "category": "Kontrola i raportowanie",
+    "entry": "OKR",
+    "definition": "Objectives and Key Results – framework zarządzania celami składający się z ambitnego celu (Objective) oraz mierzalnych rezultatów (Key Results). OKR koncentruje się na zmianie, wzroście i realizacji strategii organizacji."
+  },
+  {
+    "category": "Kontrola i raportowanie",
+    "entry": "Dashboard",
+    "definition": "Interaktywny panel prezentujący kluczowe metryki projektu lub produktu w czasie rzeczywistym. Umożliwia szybkie monitorowanie KPI, postępu, ryzyk i trendów bez analizy szczegółowych raportów."
+  },
+  {
+    "category": "Kontrola i raportowanie",
+    "entry": "Status Report",
+    "definition": "Regularny raport projektowy podsumowujący postęp prac, status budżetu, ryzyka, blokery i kolejne kroki. Weekly report skupia się operacyjnie, monthly report dodatkowo na trendach i finansach."
+  },
+  {
+    "category": "Kontrola i raportowanie",
+    "entry": "RAID Log",
+    "definition": "Rejestr projektu zawierający Risks, Assumptions, Issues i Dependencies. Służy do centralnego monitorowania ryzyk, problemów, zależności i założeń wpływających na projekt."
+  },
+  {
+    "category": "Kontrola i raportowanie",
+    "entry": "Action / Decision Log",
+    "definition": "Rejestr decyzji i działań ustalonych podczas spotkań. Zawiera właściciela zadania, termin realizacji i status, zapewniając rozliczalność oraz historię decyzji projektowych."
+  },
+  {
+    "category": "Kontrola i raportowanie",
+    "entry": "EV / PV / AC",
+    "definition": "Metryki Earned Value Management: PV (Planned Value) – wartość zaplanowanej pracy, AC (Actual Cost) – rzeczywisty koszt, EV (Earned Value) – wartość wykonanej pracy. Pozwalają ocenić harmonogram i budżet projektu."
+  },
+  {
+    "category": "Kontrola i raportowanie",
+    "entry": "SPI / CPI",
+    "definition": "SPI (Schedule Performance Index) mierzy efektywność harmonogramu, a CPI (Cost Performance Index) efektywność kosztową projektu. Wartość poniżej 1 oznacza opóźnienia lub przekroczenie budżetu."
+  },
+  {
+    "category": "Kontrola i raportowanie",
+    "entry": "Forecast",
+    "definition": "Prognoza przyszłych wyników projektu oparta na aktualnych danych i trendach. Dotyczy najczęściej daty zakończenia, kosztu końcowego lub przewidywanej jakości."
+  },
+  {
+    "category": "Kontrola i raportowanie",
+    "entry": "Variance Analysis",
+    "definition": "Analiza odchyleń między planem a rzeczywistym wykonaniem projektu. Pomaga identyfikować przyczyny opóźnień, przekroczeń budżetu i problemów jakościowych."
+  },
+  {
+    "category": "Kontrola i raportowanie",
+    "entry": "Health Check / Audit",
+    "definition": "Niezależna ocena projektu. Health Check to mniej formalny przegląd doradczy, a Audit to formalna kontrola zgodności z procesami, standardami i regulacjami."
+  },
+  {
+    "category": "Kontrola i raportowanie",
+    "entry": "RAG Status",
+    "definition": "Red-Amber-Green Status – system raportowania statusu projektu za pomocą kolorów: Green oznacza brak zagrożeń, Amber ryzyko wymagające uwagi, Red krytyczny problem wymagający eskalacji."
+  },
+  {
+    "category": "Kontrola i raportowanie",
+    "entry": "Compliance",
+    "definition": "Zapewnienie zgodności projektu z regulacjami prawnymi, standardami branżowymi, bezpieczeństwem oraz politykami organizacji. Kluczowe m.in. w sektorach regulowanych."
+  },
+  {
+    "category": "Kontrola i raportowanie",
+    "entry": "Lessons Learned Register",
+    "definition": "Repozytorium wiedzy zawierające sukcesy, błędy i rekomendacje z projektu. Służy do poprawy procesów i unikania powtarzania tych samych problemów."
   },
   {
     "category": "Ryzyko i problemy",
-    "word": "Risk",
-    "summary": "Niepewne zdarzenie lub warunek, który jeśli wystąpi, będzie miał pozytywny lub negatywny wpływ na cele projektu. Zarządzanie ryzykiem polega na jego wczesnej identyfikacji i planowaniu odpowiedzi. Ryzyko to zdarzenie, które może się wydarzyć w przyszłości."
+    "entry": "Risk",
+    "definition": "Potencjalne zdarzenie mogące pozytywnie lub negatywnie wpłynąć na projekt. Ryzyko jeszcze nie wystąpiło i wymaga identyfikacji, oceny oraz planu reakcji."
   },
   {
     "category": "Ryzyko i problemy",
-    "word": "Issue",
-    "summary": "Problem, który już wystąpił i obecnie wpływa na projekt. Wymaga natychmiastowego działania i często eskalacji. W przeciwieństwie do ryzyka, problem to rzeczywistość, z którą trzeba się zmierzyć tu i teraz."
+    "entry": "Issue",
+    "definition": "Problem, który już wystąpił i wpływa na projekt. Wymaga natychmiastowego działania, właściciela oraz często eskalacji."
   },
   {
     "category": "Ryzyko i problemy",
-    "word": "Blocker / Impediment",
-    "summary": "Blocker to przeszkoda, która całkowicie zatrzymuje prace nad konkretnym zadaniem. Impediment to czynnik, który spowalnia zespół, ale nie zatrzymuje go całkowicie. Scrum Master i PM powinni priorytetowo usuwać te bariery."
+    "entry": "Blocker / Impediment",
+    "definition": "Blocker całkowicie uniemożliwia realizację zadania, a Impediment jedynie spowalnia pracę zespołu. Usuwanie przeszkód to kluczowa odpowiedzialność PM-a lub Scrum Mastera."
   },
   {
     "category": "Ryzyko i problemy",
-    "word": "Risk Register",
-    "summary": "Formalny dokument zawierający listę wszystkich zidentyfikowanych ryzyk wraz z ich opisem, prawdopodobieństwem i wpływem. Zawiera również informację o osobie odpowiedzialnej za monitorowanie danego ryzyka. Jest to żywy dokument, aktualizowany przez cały cykl życia projektu."
+    "entry": "Risk Register",
+    "definition": "Formalny rejestr ryzyk projektu zawierający opis ryzyka, prawdopodobieństwo, wpływ, priorytet, właściciela i plan reakcji."
   },
   {
     "category": "Ryzyko i problemy",
-    "word": "Mitigation",
-    "summary": "Działanie mające na celu zmniejszenie prawdopodobieństwa wystąpienia ryzyka lub zminimalizowanie jego negatywnych skutków. Przykładem mitygacji jest przeprowadzenie dodatkowych testów przed wdrożeniem. Jest to proaktywne podejście do zarządzania niepewnością."
+    "entry": "Mitigation",
+    "definition": "Działania zmniejszające prawdopodobieństwo wystąpienia ryzyka lub ograniczające jego wpływ na projekt. Przykład: dodatkowe testy lub backup dostawcy."
   },
   {
     "category": "Ryzyko i problemy",
-    "word": "Risk Response",
-    "summary": "Strategia reagowania na ryzyko, która może obejmować: unikanie, przeniesienie, łagodzenie lub akceptację. Wybór strategii zależy od wagi ryzyka i kosztów wdrożenia odpowiedzi. Każda odpowiedź powinna być wpisana do planu projektu."
-  },
-  {
-    "category": "Ryzyko i problemy",
-    "word": "Contingency / Fallback Plan",
-    "summary": "Plan awaryjny uruchamiany, gdy zidentyfikowane ryzyko stanie się problemem. Plan rezerwowy to rozwiązanie ostateczne, stosowane, gdy plan awaryjny zawiedzie. Zapewniają one ciągłość prac w sytuacjach kryzysowych."
-  },
-  {
-    "category": "Ryzyko i problemy",
-    "word": "Assumption / Dependency",
-    "summary": "Założenie to czynnik, który przyjmujemy za prawdziwy bez dowodów na etapie planowania. Zależność to relacja z czynnikiem zewnętrznym lub innym zadaniem. Oba elementy są źródłem potencjalnych ryzyk, jeśli okażą się błędne lub zostaną niedotrzymane."
-  },
-  {
-    "category": "Ryzyko i problemy",
-    "word": "Root Cause Analysis (RCA)",
-    "summary": "Technika rozwiązywania problemów polegająca na dotarciu do ich pierwotnej przyczyny, a nie tylko leczeniu objawów. Często stosuje się metodę \"5x Dlaczego\". Eliminuje źródło problemu, zapobiegając jego powtórzeniu się w przyszłości."
-  },
-  {
-    "category": "Ryzyko i problemy",
-    "word": "Impact Analysis",
-    "summary": "Analiza wpływu, czyli badanie, jak dana zmiana lub problem wpłynie na inne części systemu lub projektu. Pomaga w podejmowaniu świadomych decyzji o priorytetach i koniecznych poprawkach. Jest niezbędnym elementem procesu zarządzania zmianą."
-  },
-  {
-    "category": "Ryzyko i problemy",
-    "word": "Probability / Impact Matrix",
-    "summary": "Narzędzie wizualne służące do oceny ważności ryzyk poprzez zestawienie prawdopodobieństwa ich wystąpienia z siłą wpływu na projekt. Ryzyka o wysokim prawdopodobieństwie i dużym wpływie wymagają szczególnej uwagi. Ułatwia to obiektywną priorytetyzację działań mitygacyjnych."
-  },
-  {
-    "category": "Ryzyko i problemy",
-    "word": "Technical Debt",
-    "summary": "Dług techniczny to koszt wynikający z wybrania łatwiejszego rozwiązania technicznego zamiast podejścia optymalnego. Może przyspieszyć wdrożenie MVP, ale z czasem spowalnia rozwój i zwiększa koszty utrzymania. Musi być aktywnie zarządzany i \"spłacany\" poprzez refaktoryzację kodu."
-  },
-  {
-    "category": "Procesy PM",
-    "word": "Initiating",
-    "summary": "Pierwsza faza projektu, w której definiuje się jego wizję, cele i uzyskuje formalną zgodę na start. Powstaje wtedy Karta Projektu i identyfikowani są główni interesariusze. Bez poprawnej inicjacji projekt często brakuje jasnego kierunku."
-  },
-  {
-    "category": "Procesy PM",
-    "word": "Planning",
-    "summary": "Proces tworzenia mapy drogowej projektu, w tym harmonogramu, budżetu i planu jakości. Określa się, jak projekt będzie realizowany, monitorowany i kontrolowany. Dobry plan jest elastyczny, ale zapewnia niezbędne ramy do pracy zespołu."
-  },
-  {
-    "category": "Procesy PM",
-    "word": "Executing",
-    "summary": "Faza, w której zespół faktycznie wykonuje zaplanowane prace, aby stworzyć produkt. PM skupia się tutaj na koordynacji ludzi, zarządzaniu komunikacją i dbaniu o morale zespołu. Większość budżetu projektu jest wydatkowana właśnie na tym etapie."
-  },
-  {
-    "category": "Procesy PM",
-    "word": "Monitoring & Controlling",
-    "summary": "Równoległy proces śledzenia postępów i porównywania ich z planem w celu wykrycia odchyleń. Obejmuje kontrolę kosztów, jakości oraz zarządzanie zmianą. Zapewnia, że projekt nie \"zboczy z trasy\" bez wiedzy osób decyzyjnych."
-  },
-  {
-    "category": "Procesy PM",
-    "word": "Closing",
-    "summary": "Końcowy etap projektu, w którym następuje formalne przekazanie produktu klientowi i rozwiązanie zespołu. Obejmuje archiwizację dokumentacji, zamknięcie kontraktów oraz przeprowadzenie spotkania Lessons Learned. Poprawne zamknięcie pozwala na uporządkowane zakończenie inwestycji."
-  },
-  {
-    "category": "Procesy PM",
-    "word": "Change Management",
-    "summary": "Proces obsługi wniosków o zmianę zakresu, czasu lub kosztu projektu. Zapewnia, że każda zmiana jest oceniona pod kątem wpływu i formalnie zatwierdzona. Zapobiega chaosowi wynikającemu z niekontrolowanego rozrastania się projektu."
-  },
-  {
-    "category": "Procesy PM",
-    "word": "Configuration Management",
-    "summary": "Zarządzanie wersjami i spójnością produktów projektu. Dba o to, aby każdy wiedział, która wersja jest aktualna i jak odtworzyć poprzednie stany systemu. Jest to fundament stabilnego środowiska wytwórczego."
-  },
-  {
-    "category": "Procesy PM",
-    "word": "Quality Management",
-    "summary": "Działania mające na celu zapewnienie, że produkt projektu spełnia wymagania i oczekiwania klienta. Obejmuje planowanie jakości, zapewnienie jakości oraz kontrolę jakości. Jakość powinna być wbudowana w proces, a nie tylko sprawdzana na końcu."
-  },
-  {
-    "category": "Procesy PM",
-    "word": "Resource / Communication Management",
-    "summary": "Zarządzanie ludźmi i przepływem informacji. Pierwszy proces dba o motywację i rozwój zespołu, drugi o to, by właściwe osoby dostawały właściwe informacje we właściwym czasie. Są to aspekty zarządzania, które często decydują o sukcesie."
-  },
-  {
-    "category": "Procesy PM",
-    "word": "Procurement / Stakeholder Management",
-    "summary": "Zarządzanie dostawcami zewnętrznymi oraz relacjami z osobami mającymi wpływ na projekt. Pierwszy proces skupia się na kontraktach i dostawach, drugi na budowaniu poparcia dla projektu. Oba wymagają umiejętności negocjacyjnych i dyplomatycznych."
-  },
-  {
-    "category": "Procesy PM",
-    "word": "Risk Management",
-    "summary": "Systematyczny proces identyfikacji, analizy i reagowania na ryzyka projektowe. Nie jest to działanie jednorazowe, lecz ciągła aktywność przez cały czas trwania projektu. Pomaga w proaktywnym unikaniu problemów, zamiast tylko reagowania na nie."
-  },
-  {
-    "category": "Procesy PM",
-    "word": "Knowledge Transfer (KT)",
-    "summary": "Proces przekazywania wiedzy o produkcie od zespołu projektowego do zespołu utrzymaniowego lub klienta. Zapewnia, że po zakończeniu projektu odbiorca będzie potrafił samodzielnie korzystać z rozwiązania i je serwisować. Jest kluczowy dla długoterminowego sukcesu wdrożenia."
-  },
-  {
-    "category": "Procesy PM",
-    "word": "Continuous Improvement",
-    "summary": "Stałe dążenie do doskonalenia procesów i jakości pracy zespołu. W Agile realizowane poprzez retrospektywy, gdzie zespół analizuje swoje błędy i planuje usprawnienia na kolejny sprint. Pozwala na stopniowe zwiększanie wydajności i satysfakcji z pracy."
-  },
-  {
-    "category": "Metodyki",
-    "word": "Waterfall",
-    "summary": "Tradycyjne, sekwencyjne podejście do zarządzania projektem, gdzie każda faza musi się skończyć, aby kolejna mogła się zacząć. Jest bardzo przewidywalne, ale mało odporne na zmiany w trakcie trwania prac. Dobrze sprawdza się w projektach o bardzo stabilnych wymaganiach."
-  },
-  {
-    "category": "Metodyki",
-    "word": "Agile",
-    "summary": "Podejście zwinne, oparte na iteracyjnym dostarczaniu wartości i bliskiej współpracy z klientem. Skupia się na ludziach i interakcjach ponad procesy i narzędzia. Pozwala na szybkie reagowanie na zmiany rynkowe i feedback użytkowników."
-  },
-  {
-    "category": "Metodyki",
-    "word": "Hybrid",
-    "summary": "Model łączący elementy podejścia kaskadowego i zwinnego. Często planowanie wysokopoziomowe i budżetowanie odbywa się w modelu Waterfall, a samo wytwarzanie oprogramowania w Agile. Pozwala na zachowanie korporacyjnego nadzoru przy zachowaniu elastyczności zespołu."
-  },
-  {
-    "category": "Metodyki",
-    "word": "Scrum / Kanban",
-    "summary": "Scrum to framework zwinny oparty na sprintach, konkretnych rolach i ceremoniach. Kanban to metoda wizualizacji przepływu pracy i ograniczania pracy w toku, bez sztywnych iteracji. Wybór zależy od charakteru zadań zespołu."
-  },
-  {
-    "category": "Metodyki",
-    "word": "SAFe / LeSS",
-    "summary": "Frameworki służące do skalowania Agile na całe duże organizacje. SAFe jest bardzo sformalizowany i zawiera gotowe recepty na współpracę setek osób. LeSS stawia na uproszczenie struktur i minimalizm, starając się zachować ducha małego Scruma."
-  },
-  {
-    "category": "Metodyki",
-    "word": "XP (Extreme Programming)",
-    "summary": "Metodyka zwinna skupiona na wysokiej jakości inżynierskiej oprogramowania. Promuje praktyki takie jak programowanie w parach, Test-Driven Development i częste wydania. Ma na celu tworzenie kodu odpornego na zmiany i błędy."
-  },
-  {
-    "category": "Metodyki",
-    "word": "PRINCE2 / PMBOK",
-    "summary": "PRINCE2 to brytyjska metodyka procesowa z wyraźnym naciskiem na uzasadnienie biznesowe i role decyzyjne. PMBOK to amerykański zbiór dobrych praktyk i standardów zarządzania. Oba podejścia są powszechnie uznawane za światowe standardy zawodowe PM-ów."
-  },
-  {
-    "category": "Metodyki",
-    "word": "Lean / Lean Startup",
-    "summary": "Filozofia ograniczania marnotrawstwa i skupienia na dostarczaniu wartości. Lean Startup to podejście do budowania nowych biznesów oparte na szybkim eksperymentowaniu i weryfikowaniu założeń. Pomagają oszczędzać zasoby poprzez unikanie budowania funkcji, których nikt nie chce."
-  },
-  {
-    "category": "Metodyki",
-    "word": "Six Sigma",
-    "summary": "Metoda zarządzania jakością skupiona na minimalizacji zmienności procesów i eliminacji błędów. Wykorzystuje zaawansowane narzędzia statystyczne do analizy danych. Często łączona z Lean w model Lean Six Sigma dla maksymalizacji efektywności."
-  },
-  {
-    "category": "Metodyki",
-    "word": "PERT / CPM",
-    "summary": "Techniki analizy sieciowej harmonogramu. PERT służy do szacowania czasu przy dużej niepewności. CPM skupia się na wyznaczaniu ścieżki krytycznej w harmonogramie."
-  },
-  {
-    "category": "Metodyki",
-    "word": "ITIL",
-    "summary": "Zbiór dobrych praktyk zarządzania usługami IT. Skupia się na tym, jak dostarczać usługi, które wspierają potrzeby biznesu, a nie tylko na technologii. Jest kluczowy dla działów wsparcia i operacji IT po zakończeniu projektu."
-  },
-  {
-    "category": "Metodyki",
-    "word": "DevOps",
-    "summary": "Kultura i zestaw praktyk łączących rozwój oprogramowania z jego utrzymaniem. Promuje automatyzację, CI/CD i wspólną odpowiedzialność za działanie systemu na produkcji. Skraca czas od napisania kodu do jego bezpiecznego wdrożenia u klienta."
-  },
-  {
-    "category": "Agile / Scrum",
-    "word": "Sprint",
-    "summary": "Podstawowa, ograniczona w czasie jednostka pracy w Scrumie, trwająca zazwyczaj od jednego do czterech tygodni. Podczas Sprintu zespół dąży do wytworzenia gotowego do wydania przyrostu produktu o określonej wartości. Stała długość Sprintów pomaga w budowaniu rytmu pracy i przewidywalności dostarczania."
-  },
-  {
-    "category": "Agile / Scrum",
-    "word": "Sprint Goal",
-    "summary": "Krótkie sformułowanie określające główny cel, jaki zespół chce osiągnąć w danym Sprincie. Zapewnia on zespołowi elastyczność w doborze konkretnych zadań, dopóki wspierają one ten cel. Wspólny cel integruje zespół wokół jednej, jasnej wartości biznesowej."
-  },
-  {
-    "category": "Agile / Scrum",
-    "word": "Sprint Planning",
-    "summary": "Spotkanie na początku każdego Sprintu, podczas którego zespół wybiera zadania z Product Backlogu do realizacji. Określa się na nim, co zostanie zrobione oraz jak zespół zamierza to osiągnąć. Wynikiem planowania jest Sprint Backlog oraz zatwierdzony Sprint Goal."
-  },
-  {
-    "category": "Agile / Scrum",
-    "word": "Daily Standup",
-    "summary": "Krótkie, codzienne spotkanie synchronizacyjne zespołu, trwające nie dłużej niż 15 minut. Służy ono do omówienia postępów w realizacji celu Sprintu oraz zidentyfikowania ewentualnych przeszkód. Spotkanie to promuje transparentność i pozwala na szybką adaptację planu dnia."
-  },
-  {
-    "category": "Agile / Scrum",
-    "word": "Sprint Review",
-    "summary": "Wydarzenie odbywające się na koniec Sprintu, podczas którego zespół prezentuje efekty swojej pracy interesariuszom. Celem jest zebranie informacji zwrotnej i omówienie dalszych kroków w rozwoju produktu. To moment, w którym sprawdza się, czy dostarczony przyrost spełnia oczekiwania biznesowe."
-  },
-  {
-    "category": "Agile / Scrum",
-    "word": "Sprint Retrospective",
-    "summary": "Spotkanie zespołu po zakończeniu Sprintu, poświęcone analizie samego procesu pracy. Zespół zastanawia się, co poszło dobrze, a co wymaga poprawy w relacjach, narzędziach czy procesach. Efektem retrospektywy są konkretne usprawnienia do wdrożenia w kolejnym Sprincie."
-  },
-  {
-    "category": "Agile / Scrum",
-    "word": "Velocity",
-    "summary": "Metryka określająca ilość pracy, jaką zespół jest w stanie wykonać w trakcie jednego Sprintu. Często wyrażana jest w Story Pointach jako średnia z kilku ostatnich iteracji. Pomaga ona w prognozowaniu terminów dostarczenia większych części zakresu."
-  },
-  {
-    "category": "Agile / Scrum",
-    "word": "Story Points",
-    "summary": "Jednostka miary używana do szacowania relatywnej pracochłonności i złożoności zadań. Zamiast godzin, zespół porównuje zadania między sobą, co pozwala uniknąć błędów wynikających z różnego tempa pracy poszczególnych osób. Ułatwia to planowanie bez presji sztywnych ram czasowych dla każdego mikro-zadania."
-  },
-  {
-    "category": "Agile / Scrum",
-    "word": "Product Increment / Increment",
-    "summary": "Konkretna, zweryfikowana pod kątem jakości część produktu powstała w Sprincie. Każdy przyrost musi być gotowy zgodnie z DoD i współgrać z poprzednimi przyrostami. Suma wszystkich przyrostów stanowi aktualny stan produktu."
-  },
-  {
-    "category": "Agile / Scrum",
-    "word": "Release",
-    "summary": "Moment udostępnienia konkretnej wersji lub zestawu funkcjonalności użytkownikom końcowym. W Agile wydania mogą odbywać się po każdym Sprincie lub nawet częściej, zależnie od dojrzałości procesów. Planowanie wydań pozwala na koordynację działań biznesowych i marketingowych."
-  },
-  {
-    "category": "Agile / Scrum",
-    "word": "PI Planning (Program Increment Planning)",
-    "summary": "Kluczowe wydarzenie w frameworku SAFe, służące do planowania prac dla całego pociągu na kilka iteracji wprzód. Angażuje wszystkie zespoły i interesariuszy w celu synchronizacji celów i zarządzania zależnościami. Wynikiem jest wspólny plan i zrozumienie ryzyk na poziomie programu."
-  },
-  {
-    "category": "Agile / Scrum",
-    "word": "Scrum of Scrums",
-    "summary": "Technika skalowania Scruma, polegająca na spotkaniach reprezentantów różnych zespołów pracujących nad tym samym produktem. Służy ona koordynacji prac, rozwiązywaniu konfliktów technicznych i zarządzaniu wspólnymi zależnościami. Pozwala zachować zwinność nawet przy bardzo dużych przedsięwzięciach."
-  },
-  {
-    "category": "Agile / Scrum",
-    "word": "Kanban Board",
-    "summary": "Narzędzie wizualne służące do zarządzania przepływem pracy poprzez kolumny reprezentujące etapy procesu. Pozwala na natychmiastową identyfikację wąskich gardeł i nadmiaru pracy w toku. Tablica zapewnia pełną transparentność statusu wszystkich zadań dla całego zespołu."
-  },
-  {
-    "category": "Agile / Scrum",
-    "word": "WIP Limit (Work In Progress Limit)",
-    "summary": "Ograniczenie liczby zadań, które mogą znajdować się w danym etapie pracy jednocześnie. Ma na celu przyspieszenie dostarczania poprzez skupienie się na kończeniu zadań, a nie tylko ich rozpoczynaniu. Pomaga zespołowi utrzymywać płynność i unikać przeciążenia."
-  },
-  {
-    "category": "Agile / Scrum",
-    "word": "Definition of Done (DoD)",
-    "summary": "Wspólne dla zespołu zrozumienie, jakie standardy jakościowe musi spełnić zadanie, by uznać je za ukończone. Obejmuje np. testy, przegląd kodu czy dokumentację. Zapobiega to ukrywaniu niedokończonych prac pod hasłem gotowe."
-  },
-  {
-    "category": "Agile / Scrum",
-    "word": "Definition of Ready (DoR)",
-    "summary": "Zestaw kryteriów, które musi spełnić zadanie z backlogu, aby zespół mógł je przyjąć do Sprintu. Gwarantuje, że zadanie jest jasne, posiada kryteria akceptacji i nie ma zewnętrznych blokad. Zmniejsza to ryzyko przestojów w trakcie trwania iteracji."
-  },
-  {
-    "category": "Agile / Scrum",
-    "word": "Agile Coach",
-    "summary": "Ekspert wspierający organizację i zespoły we wdrażaniu i optymalizacji zwinnych metod pracy. Skupia się na zmianie kultury organizacyjnej i mindsetu, a nie tylko na samych procesach. Pomaga liderom zrozumieć ich rolę w środowisku zwinnym."
-  },
-  {
-    "category": "Agile / Scrum",
-    "word": "Ceremony",
-    "summary": "Nazwa dla formalnych spotkań w Scrumie, takich jak Planning, Review czy Retrospective. Każda ceremonia ma swój jasny cel i określony czas trwania. Ich regularność buduje stabilne środowisko pracy dla zespołu."
-  },
-  {
-    "category": "Agile / Scrum",
-    "word": "Servant Leadership",
-    "summary": "Styl przywództwa, w którym lider skupia się na służeniu potrzebom zespołu i usuwaniu barier. Zamiast wydawania poleceń, wspiera on samoorganizację i rozwój kompetencji pracowników. Jest to kluczowa cecha skutecznego Scrum Mastera."
-  },
-  {
-    "category": "Agile / Scrum",
-    "word": "Continuous Integration (CI)",
-    "summary": "Praktyka polegająca na częstym łączeniu zmian w kodzie wszystkich deweloperów do głównego repozytorium. Każde połączenie jest automatycznie weryfikowane przez testy, co pozwala na szybkie wykrywanie błędów. Zapewnia to stabilność bazy kodu przez cały czas trwania projektu."
-  },
-  {
-    "category": "Agile / Scrum",
-    "word": "Continuous Delivery (CD)",
-    "summary": "Podejście, w którym oprogramowanie jest budowane w taki sposób, aby mogło być wydane na produkcję w dowolnym momencie. Wymaga wysokiego stopnia automatyzacji testów i procesów budowania. Decyzja o samym wydaniu pozostaje zazwyczaj decyzją biznesową."
-  },
-  {
-    "category": "Agile / Scrum",
-    "word": "Continuous Deployment (CD)",
-    "summary": "Rozszerzenie Continuous Delivery, gdzie każda zmiana, która przejdzie przez testy automatyczne, jest automatycznie wdrażana na produkcję. Eliminuje to ręczną interwencję w proces wydawniczy i pozwala na błyskawiczne dostarczanie wartości. Wymaga bardzo dojrzałej kultury inżynierskiej i monitoringu."
-  },
-  {
-    "category": "Komunikacja i governance",
-    "word": "Communication Plan",
-    "summary": "Dokument określający kto, komu, kiedy i w jaki sposób przekazuje kluczowe informacje w projekcie. Zawiera kanały komunikacji, częstotliwość raportowania oraz listę odbiorców. Zapobiega chaosowi informacyjnemu i zapewnia, że wszyscy interesariusze są odpowiednio poinformowani."
-  },
-  {
-    "category": "Komunikacja i governance",
-    "word": "Stakeholder Engagement Plan",
-    "summary": "Strategia budowania i utrzymywania relacji z osobami mającymi wpływ na projekt. Określa, jak angażować poszczególnych interesariuszy, aby zyskać ich wsparcie i minimalizować opór. Jest kluczowy dla sprawnego zarządzania oczekiwaniami."
-  },
-  {
-    "category": "Komunikacja i governance",
-    "word": "Meeting Cadence",
-    "summary": "Ustalony rytm i częstotliwość regularnych spotkań projektowych. Dzięki stałej kadencji zespół i klient mogą lepiej planować swoją pracę. Pomaga w utrzymaniu tempa projektu i zapewnia przewidywalne punkty kontrolne."
-  },
-  {
-    "category": "Komunikacja i governance",
-    "word": "Steering Committee",
-    "summary": "Najwyższy organ nadzorczy projektu, podejmujący kluczowe decyzje strategiczne i finansowe. Składa się ze sponsorów oraz przedstawicieli najwyższego kierownictwa. Rozstrzyga spory, których nie udało się rozwiązać na poziomie operacyjnym."
-  },
-  {
-    "category": "Komunikacja i governance",
-    "word": "Status Call",
-    "summary": "Regularne, zazwyczaj krótkie spotkanie służące do szybkiego omówienia aktualnego postępu prac. Koncentruje się na tym, co zostało zrobione od ostatniego spotkania i jakie są najbliższe kroki. Jest to podstawowe narzędzie operacyjnej synchronizacji z klientem."
-  },
-  {
-    "category": "Komunikacja i governance",
-    "word": "Town Hall",
-    "summary": "Spotkanie informacyjne dla wszystkich pracowników lub dużego działu, prowadzone przez liderów. Służy do przekazywania ważnych wiadomości o strategii, zmianach i sukcesach organizacji. Buduje poczucie wspólnoty i transparentności w dużych strukturach."
-  },
-  {
-    "category": "Komunikacja i governance",
-    "word": "Escalation Path",
-    "summary": "Jasno określona procedura zgłaszania problemów na wyższe szczeble zarządzania. Definiuje, do kogo należy się zwrócić, gdy dana kwestia przekracza uprawnienia Project Managera. Zapewnia szybkie reagowanie w sytuacjach krytycznych."
-  },
-  {
-    "category": "Komunikacja i governance",
-    "word": "Governance Board",
-    "summary": "Organ odpowiedzialny za nadzór nad zgodnością projektu ze standardami i polityką firmy. Dba o to, by projekty były prowadzone w sposób etyczny, bezpieczny i efektywny. Może nakładać wymagania dotyczące raportowania i audytów."
-  },
-  {
-    "category": "Komunikacja i governance",
-    "word": "RACI Matrix",
-    "summary": "Macierz odpowiedzialności określająca role w poszczególnych zadaniach (Responsible, Accountable, Consulted, Informed). Pomaga uniknąć zamieszania co do tego, kto realnie wykonuje pracę, a kto ją zatwierdza. Jest niezbędnym narzędziem w każdym złożonym projekcie."
-  },
-  {
-    "category": "Komunikacja i governance",
-    "word": "DACI",
-    "summary": "Alternatywny model odpowiedzialności (Driver, Approver, Contributor, Informed) skupiony na procesie podejmowania decyzji. Jasno wskazuje osobę prowadzącą proces oraz tę, która ma ostateczny głos decyzyjny. Przyspiesza działanie poprzez eliminację niejasności decyzyjnych."
-  },
-  {
-    "category": "Komunikacja i governance",
-    "word": "Decision Log",
-    "summary": "Rejestr wszystkich kluczowych decyzji podjętych w trakcie projektu wraz z ich uzasadnieniem. Pozwala odtworzyć tok rozumowania w przyszłości i uniknąć ponownego dyskutowania tych samych kwestii. Stanowi ważną część dokumentacji historycznej projektu."
-  },
-  {
-    "category": "Komunikacja i governance",
-    "word": "Action Items",
-    "summary": "Lista konkretnych zadań do wykonania wynikających ze spotkań lub bieżących potrzeb. Każdy punkt powinien mieć przypisaną osobę odpowiedzialną i termin realizacji. Monitorowanie action items gwarantuje, że ustalenia ze spotkań nie zostaną zapomniane."
-  },
-  {
-    "category": "Komunikacja i governance",
-    "word": "Minutes of Meeting (MoM)",
-    "summary": "Oficjalna notatka ze spotkania podsumowująca główne punkty dyskusji i podjęte decyzje. Jest rozsyłana do uczestników w celu potwierdzenia wspólnego zrozumienia ustaleń. Służy jako dowód w przypadku późniejszych rozbieżności w interpretacji."
-  },
-  {
-    "category": "Komunikacja i governance",
-    "word": "Reporting Line",
-    "summary": "Struktura podległości w projekcie lub organizacji, określająca, przed kim dany pracownik odpowiada za swoje wyniki. Pomaga w zachowaniu dyscypliny i jasności w procesach ocen pracowniczych. W projektach macierzowych może być złożona."
-  },
-  {
-    "category": "Komunikacja i governance",
-    "word": "Checkpoint / Checkpoint Meeting",
-    "summary": "Punkt kontrolny w harmonogramie służący do weryfikacji, czy projekt osiągnął zakładane cele cząstkowe. Spotkanie to pozwala na ocenę jakości dostarczonych elementów przed przejściem dalej. Może wiązać się z formalną akceptacją klienta."
-  },
-  {
-    "category": "Komunikacja i governance",
-    "word": "Project Board",
-    "summary": "Grupa osób odpowiedzialna za nadzór nad realizacją konkretnego projektu w ramach organizacji. Może pełnić podobną funkcję do komitetu sterującego, ale często skupia się bardziej na aspektach technicznych i operacyjnych. Zapewnia wsparcie merytoryczne dla Project Managera."
-  },
-  {
-    "category": "Komunikacja i governance",
-    "word": "Operating Model",
-    "summary": "Model operacyjny definiujący, jak organizacja lub projekt funkcjonuje na co dzień. Obejmuje procesy, strukturę zespołów, narzędzia i zasady współpracy. Zapewnia spójność działań we wszystkich obszarach delivery."
-  },
-  {
-    "category": "Zamknięcie projektu",
-    "word": "Handover",
-    "summary": "Proces formalnego przekazania produktów projektu do klienta lub zespołu utrzymaniowego. Obejmuje przekazanie dokumentacji, kodów źródłowych i niezbędnej wiedzy operacyjnej. Jest to moment, w którym odpowiedzialność za produkt zmienia właściciela."
-  },
-  {
-    "category": "Zamknięcie projektu",
-    "word": "Acceptance",
-    "summary": "Oficjalne potwierdzenie przez klienta, że dostarczony produkt spełnia wszystkie wymagania i jest gotowy do użytku. Zazwyczaj opiera się na wynikach testów akceptacyjnych. Jest to kluczowy warunek do końcowego rozliczenia projektu."
-  },
-  {
-    "category": "Zamknięcie projektu",
-    "word": "Go-live",
-    "summary": "Moment uruchomienia produkcyjnego systemu i udostępnienia go rzeczywistym użytkownikom. Wiąże się z wysokim ryzykiem i wymaga szczegółowego planu wdrożenia oraz gotowości wsparcia. Często odbywa się poza standardowymi godzinami pracy."
-  },
-  {
-    "category": "Zamknięcie projektu",
-    "word": "Hypercare",
-    "summary": "Okres wzmożonego wsparcia technicznego bezpośrednio po wdrożeniu produkcyjnym. Zespół projektowy pozostaje w gotowości, aby błyskawicznie reagować na ewentualne błędy i problemy użytkowników. Trwa zazwyczaj od kilku dni do kilku tygodni."
-  },
-  {
-    "category": "Zamknięcie projektu",
-    "word": "Closure Report",
-    "summary": "Raport zamykający, który podsumowuje całą realizację projektu w odniesieniu do pierwotnych założeń. Zawiera zestawienie kosztów, czasu trwania oraz stopień osiągnięcia celów. Służy do formalnego zwolnienia zasobów i zakończenia inwestycji."
-  },
-  {
-    "category": "Zamknięcie projektu",
-    "word": "Lessons Learned",
-    "summary": "Proces analizy doświadczeń z projektu w celu wyciągnięcia wniosków na przyszłość. Dokumentuje zarówno to, co się udało, jak i błędy, których należy unikać. Wiedza ta powinna być dostępna dla innych PM-ów w organizacji."
-  },
-  {
-    "category": "Zamknięcie projektu",
-    "word": "Post-Implementation Review (PIR)",
-    "summary": "Przegląd dokonywany po pewnym czasie od wdrożenia, oceniający czy projekt przyniósł zakładane korzyści biznesowe. Skupia się na realnych efektach operacyjnych, a nie tylko na samym fakcie dostarczenia systemu. Pomaga w ocenie trafności inwestycji."
-  },
-  {
-    "category": "Zamknięcie projektu",
-    "word": "Transition to Operations",
-    "summary": "Proces przejścia od fazy budowy do fazy stabilnego utrzymania produktu. Wymaga ustalenia procedur wsparcia i monitoringu systemu. Gwarantuje, że produkt nie zostanie pozostawiony bez opieki po odejściu zespołu projektowego."
-  },
-  {
-    "category": "Zamknięcie projektu",
-    "word": "Operational Readiness",
-    "summary": "Stan gotowości organizacji i infrastruktury do przejęcia i obsługi nowego produktu. Obejmuje przeszkolenie personelu, przygotowanie środowisk produkcyjnych i procedur bezpieczeństwa. Bez tego system nie powinien być wdrażany produkcyjnie."
-  },
-  {
-    "category": "Zamknięcie projektu",
-    "word": "Warranty Period",
-    "summary": "Okres gwarancji, w którym dostawca jest zobowiązany do bezpłatnego usuwania błędów wykrytych w produkcie. Zasady i czas trwania gwarancji są ściśle określone w kontrakcie. Chroni klienta przed wadliwym wykonaniem zlecenia."
-  },
-  {
-    "category": "Zamknięcie projektu",
-    "word": "Knowledge Transfer (KT)",
-    "summary": "Systematyczne przekazywanie wiedzy o architekturze, kodzie i obsłudze systemu nowemu zespołowi. Często realizowane poprzez sesje szkoleniowe i wspólną pracę. Jest niezbędne dla zachowania ciągłości działania po rozwiązaniu zespołu projektowego."
-  },
-  {
-    "category": "Zamknięcie projektu",
-    "word": "Project Archive",
-    "summary": "Proces archiwizacji całej dokumentacji projektowej, kodów i zapisów komunikacji. Zapewnia dostęp do informacji o projekcie w celach audytowych lub przy przyszłych modyfikacjach. Archiwum powinno być zorganizowane w sposób uporządkowany i bezpieczny."
-  },
-  {
-    "category": "Zamknięcie projektu",
-    "word": "Benefits Review",
-    "summary": "Analiza sprawdzająca, czy i w jakim stopniu projekt zrealizował założone korzyści finansowe i operacyjne. Może być częścią PIR lub oddzielnym procesem biznesowym. Dostarcza argumentów do podejmowania kolejnych decyzji inwestycyjnych."
-  },
-  {
-    "category": "Zamknięcie projektu",
-    "word": "Sunset / Decommissioning",
-    "summary": "Proces wycofywania z użytku starego systemu, który został zastąpiony przez nowy produkt. Obejmuje migrację ostatnich danych, wyłączenie serwerów i rozwiązanie umów licencyjnych. Jest to często kosztowny element zamykania cyklu życia technologii."
-  },
-  {
-    "category": "Delivery / Software delivery",
-    "word": "Release Management",
-    "summary": "Proces planowania, harmonogramowania i kontrolowania budowy oraz wdrażania wydań oprogramowania. Ma na celu zapewnienie, że dostarczane systemy są stabilne i spełniają wymagania jakościowe. Koordynuje prace deweloperów, testerów i działów operacyjnych."
-  },
-  {
-    "category": "Delivery / Software delivery",
-    "word": "Deployment",
-    "summary": "Techniczny proces instalacji i konfiguracji oprogramowania na wybranym środowisku. Dzięki automatyzacji proces ten staje się szybki i powtarzalny, co minimalizuje błędy ludzkie. Jest to kluczowy element codziennej pracy w delivery."
-  },
-  {
-    "category": "Delivery / Software delivery",
-    "word": "Environment",
-    "summary": "Odizolowana infrastruktura przygotowana do określonych celów, np. DEV, TEST, STAGE, PROD. Każde środowisko powinno być jak najbardziej zbliżone do produkcyjnego, aby wyniki testów były wiarygodne. Zarządzanie środowiskami jest kluczowe dla sprawnego procesu wytwórczego."
-  },
-  {
-    "category": "Delivery / Software delivery",
-    "word": "SIT (System Integration Testing)",
-    "summary": "Testy sprawdzające, czy poszczególne moduły systemu oraz systemy zewnętrzne poprawnie ze sobą współpracują. Skupiają się na przepływie danych i komunikacji między komponentami. Wykonywane są zazwyczaj po testach jednostkowych."
-  },
-  {
-    "category": "Delivery / Software delivery",
-    "word": "UAT (User Acceptance Testing)",
-    "summary": "Testy przeprowadzane przez użytkowników końcowych w celu potwierdzenia, że system spełnia ich potrzeby biznesowe. Jest to ostatnia bariera przed wdrożeniem produkcyjnym. Wynik UAT decyduje o formalnej akceptacji produktu przez klienta."
-  },
-  {
-    "category": "Delivery / Software delivery",
-    "word": "Regression Testing",
-    "summary": "Testy sprawdzające, czy nowo wprowadzone zmiany nie popsuły istniejących już funkcjonalności. W dojrzałych projektach są one w dużej mierze zautomatyzowane. Zapewniają pewność, że rozwój produktu nie powoduje jego regresji jakościowej."
-  },
-  {
-    "category": "Delivery / Software delivery",
-    "word": "Smoke Testing",
-    "summary": "Zestaw podstawowych testów wykonywanych natychmiast po nowym wdrożeniu, aby sprawdzić, czy główny rdzeń systemu działa. Jeśli smoke test zawiedzie, nie ma sensu przeprowadzać dalszych szczegółowych testów. Pomaga w szybkim odrzuceniu wadliwych wersji oprogramowania."
-  },
-  {
-    "category": "Delivery / Software delivery",
-    "word": "Production Incident",
-    "summary": "Nieplanowane zdarzenie na środowisku produkcyjnym, które zakłóca lub uniemożliwia działanie systemu dla użytkowników. Wymaga natychmiastowej reakcji zespołu wsparcia zgodnie z procedurami Incident Management. Każdy incydent powinien zostać zarejestrowany i przeanalizowany."
-  },
-  {
-    "category": "Delivery / Software delivery",
-    "word": "Hotfix",
-    "summary": "Szybka poprawka błędu krytycznego, wdrażana na produkcję poza standardowym cyklem wydań. Służy do przywrócenia działania usług w sytuacjach awaryjnych. Po wdrożeniu hotfixu należy go poprawnie włączyć do głównej linii kodu."
-  },
-  {
-    "category": "Delivery / Software delivery",
-    "word": "Rollback",
-    "summary": "Proces wycofania wdrożonej właśnie zmiany i przywrócenia poprzedniej, stabilnej wersji systemu. Stosowany, gdy nowa wersja na produkcji wykazuje błędy uniemożliwiające pracę. Zdolność do szybkiego rollbacku jest fundamentem bezpieczeństwa wdrożeń."
-  },
-  {
-    "category": "Delivery / Software delivery",
-    "word": "Change Freeze",
-    "summary": "Okres, w którym zakazane jest wprowadzanie jakichkolwiek zmian w systemach produkcyjnych. Stosowany zazwyczaj w okresach o krytycznym znaczeniu dla biznesu lub podczas dużych migracji. Minimalizuje ryzyko wystąpienia awarii w najmniej odpowiednim momencie."
-  },
-  {
-    "category": "Delivery / Software delivery",
-    "word": "Release Candidate (RC)",
-    "summary": "Wersja oprogramowania, która jest uważana za potencjalnie gotową do wydania na produkcję. Przechodzi ona najbardziej rygorystyczne testy końcowe. Jeśli zostaną w niej znalezione błędy, tworzona jest kolejna wersja."
-  },
-  {
-    "category": "Delivery / Software delivery",
-    "word": "Versioning",
-    "summary": "System numerowania i śledzenia kolejnych wersji oprogramowania oraz dokumentacji. Pozwala na jednoznaczną identyfikację tego, co dokładnie znajduje się na danym środowisku. Ułatwia współpracę wielu osób nad tym samym kodem."
-  },
-  {
-    "category": "Delivery / Software delivery",
-    "word": "CI/CD Pipeline",
-    "summary": "Zautomatyzowany ciąg procesów, przez który przechodzi kod od programisty do serwera. Eliminuje ręczne kroki i skraca czas dostarczania oprogramowania. Jest to serce nowoczesnego podejścia do software delivery."
-  },
-  {
-    "category": "Delivery / Software delivery",
-    "word": "Monitoring",
-    "summary": "Systemy i narzędzia śledzące stan zdrowia infrastruktury i aplikacji w czasie rzeczywistym. Pozwala na szybkie wykrywanie problemów, zanim odczują je użytkownicy. Jest niezbędny do proaktywnego utrzymania systemów."
-  },
-  {
-    "category": "Delivery / Software delivery",
-    "word": "Observability",
-    "summary": "Zdolność do zrozumienia wewnętrznego stanu systemu na podstawie zbieranych danych zewnętrznych. Idzie krok dalej niż monitoring, pozwalając na głęboką analizę przyczyn trudnych do uchwycenia błędów. Kluczowa w architekturach mikroserwisowych."
-  },
-  {
-    "category": "Delivery / Software delivery",
-    "word": "Service Desk",
-    "summary": "Punkt kontaktu dla użytkowników zgłaszających problemy i prośby o wsparcie techniczne. Zarządza przepływem zgłoszeń i dba o ich rozwiązywanie zgodnie z SLA. Stanowi twarz działu IT dla reszty organizacji."
-  },
-  {
-    "category": "Delivery / Software delivery",
-    "word": "Incident Management",
-    "summary": "Proces przywracania normalnego działania usług IT tak szybko, jak to możliwe po wystąpieniu awarii. Skupia się na minimalizacji negatywnego wpływu na biznes. Wykorzystuje systemy biletowe do śledzenia statusu naprawy."
-  },
-  {
-    "category": "Delivery / Software delivery",
-    "word": "Problem Management",
-    "summary": "Proces mający na celu identyfikację i wyeliminowanie przyczyn powtarzających się incydentów. Podczas gdy Incident Management gasi pożar, Problem Management dba o to, by ogień nie pojawił się ponownie. Często kończy się wdrożeniem stałej poprawki."
-  },
-  {
-    "category": "Organizacja i operacje",
-    "word": "BAU (Business as Usual)",
-    "summary": "Standardowa, codzienna działalność operacyjna firmy, która nie jest projektem. Obejmuje powtarzalne procesy wsparcia i utrzymania systemów. Środki na BAU są zazwyczaj planowane w budżecie operacyjnym."
-  },
-  {
-    "category": "Organizacja i operacje",
-    "word": "Operating Model",
-    "summary": "Struktura określająca sposób, w jaki firma lub jej działy realizują swoją strategię. Opisuje relacje między ludźmi, procesami i technologią. Pomaga w standaryzacji pracy w skali całej organizacji."
-  },
-  {
-    "category": "Organizacja i operacje",
-    "word": "Shared Services",
-    "summary": "Model organizacyjny, w którym określone funkcje są skoncentrowane w jednej jednostce obsługującej całą firmę. Pozwala to na redukcję kosztów i standaryzację jakości usług. Jednostka ta działa często na zasadzie wewnętrznego dostawcy."
-  },
-  {
-    "category": "Organizacja i operacje",
-    "word": "Center of Excellence (CoE)",
-    "summary": "Zespół ekspertów dbający o rozwój kompetencji i standardów w konkretnej dziedzinie. Dzieli się wiedzą, szkoli pracowników i promuje najlepsze praktyki w organizacji. Pomaga firmie zachować wysoką jakość w kluczowych obszarach technicznych."
-  },
-  {
-    "category": "Organizacja i operacje",
-    "word": "Resource Capacity",
-    "summary": "Całkowita ilość pracy, jaką organizacja lub zespół może wykonać w określonym czasie przy obecnych zasobach. Jest to kluczowy parametr przy planowaniu nowych projektów. Przekroczenie dostępnej wydajności prowadzi do opóźnień i spadku jakości."
-  },
-  {
-    "category": "Organizacja i operacje",
-    "word": "Utilization",
-    "summary": "Wskaźnik określający procent czasu, w którym pracownicy wykonują zadania przynoszące wartość. Pomaga managerom ocenić efektywność alokacji ludzi. Należy uważać, by zbyt wysoka utylizacja nie zablokowała czasu na naukę i innowacje."
-  },
-  {
-    "category": "Organizacja i operacje",
-    "word": "Headcount",
-    "summary": "Liczba pracowników zatrudnionych w danym zespole lub organizacji. Jest to podstawowy parametr budżetowy i planistyczny. Monitorowanie headcountu pozwala kontrolować koszty osobowe firmy."
-  },
-  {
-    "category": "Organizacja i operacje",
-    "word": "Attrition",
-    "summary": "Wskaźnik odejść pracowników z organizacji w określonym czasie. Wysoka atrycja jest sygnałem problemów z kulturą pracy lub konkurencyjnością wynagrodzeń. Wiąże się z wysokimi kosztami rekrutacji i utratą wiedzy projektowej."
-  },
-  {
-    "category": "Organizacja i operacje",
-    "word": "Onboarding",
-    "summary": "Proces wprowadzania nowego pracownika do firmy i zespołu. Obejmuje szkolenia, konfigurację sprzętu i zapoznanie z procesami. Skuteczny onboarding pozwala nowej osobie szybko osiągnąć pełną wydajność."
-  },
-  {
-    "category": "Organizacja i operacje",
-    "word": "Offboarding",
-    "summary": "Sformalizowany proces zakończenia współpracy z pracownikiem. Obejmuje odzyskanie sprzętu, odebranie dostępów do systemów oraz wywiady końcowe. Zapewnia bezpieczne i profesjonalne rozstanie."
-  },
-  {
-    "category": "Organizacja i operacje",
-    "word": "Cross-functional Team",
-    "summary": "Zespół interdyscyplinarny, składający się z osób o różnych kompetencjach. Posiada wszystkie umiejętności niezbędne do dostarczenia produktu od początku do końca bez czekania na inne działy. Jest fundamentem efektywnej pracy zwinnej."
-  },
-  {
-    "category": "Organizacja i operacje",
-    "word": "Matrix Organization",
-    "summary": "Struktura organizacyjna, w której pracownicy mają dwóch przełożonych: funkcyjnego i projektowego. Pozwala na elastyczne przydzielanie ekspertów do różnych zadań. Wymaga jednak bardzo dobrej komunikacji, by unikać konfliktów priorytetów."
-  },
-  {
-    "category": "Organizacja i operacje",
-    "word": "Remote Team",
-    "summary": "Zespół pracujący całkowicie zdalnie, bez fizycznego biura lub z rzadkimi wizytami w nim. Wymaga silnego oparcia na narzędziach cyfrowych i wysokiej kultury komunikacji pisemnej. Pozwala na zatrudnianie najlepszych talentów niezależnie od lokalizacji."
-  },
-  {
-    "category": "Organizacja i operacje",
-    "word": "Distributed Team",
-    "summary": "Zespół, którego członkowie pracują z różnych lokalizacji, często w różnych strefach czasowych. Stanowi wyzwanie dla synchronizacji pracy i budowania relacji międzyludzkich. Dobrze zarządzany zespół rozproszony może pracować w modelu 24-godzinnym."
+    "entry": "Risk Response",
+    "definition": "Strategia reakcji na ryzyko: avoid, mitigate, transfer lub accept. Każde istotne ryzyko powinno mieć przypisany plan reakcji."
   }
 ]
