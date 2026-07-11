@@ -30,7 +30,7 @@
     },
     {
       "entry": "Cross model feedback",
-      "definition": "Cross Model Feedback to metoda poprawy jakości AI, gdzie jeden model ocenia pracę drugiego. Wykrywa błędy, niespójności i halucynacje tańszych systemów, często używając zaawansowanego modelu do recenzji ekonomicznego. Zwiększa jakość odpowiedzi i bezpieczeństwo automatyzacji."
+      "definition": "Cross Model Feedback to metoda poprawy jakości AI, gdzie jeden model ocenia pracę drugiego (często zaawansowany recenzuje ekonomiczny). Wykrywa błędy, niespójności i halucynacje, zwiększając jakość i bezpieczeństwo odpowiedzi."
     },
     {
       "entry": "DELTA",
@@ -38,11 +38,11 @@
     },
     {
       "entry": "GIGO",
-      "definition": "\"Garbage In, Garbage Out\" (GIGO) to zasada IT i AI: jakość wyników zależy od jakości danych wejściowych. Błędne dane czy słaby prompt prowadzą do złych rezultatów, których nawet zaawansowana AI nie naprawi."
+      "definition": "Garbage In, Garbage Out. Fundamentalna zasada informatyki i AI mówiąca, że jakość wyników zależy bezpośrednio od jakości danych wejściowych. Błędne dane lub źle napisany prompt prowadzą do słabych rezultatów generowanych przez model. Nawet najbardziej zaawansowana AI nie naprawi niepoprawnych informacji wejściowych. Zasada jest kluczowa p..."
     },
     {
       "entry": "Human in the Lead",
-      "definition": "Human in the Lead to model współpracy z AI, w którym człowiek jest głównym liderem i właścicielem procesu. Odpowiada za projektowanie, narzędzia, dane i ryzyko, podczas gdy AI wspiera operacyjnie. Człowiek ponosi pełną odpowiedzialność za końcowe rezultaty."
+      "definition": "Model współpracy z AI, gdzie człowiek jest liderem i właścicielem procesu. Odpowiada za projektowanie, narzędzia, dane i ocenę ryzyka. AI stanowi"
     },
     {
       "entry": "Human in the Loop",
@@ -86,7 +86,7 @@
     },
     {
       "entry": "SynthID",
-      "definition": "Niewidzialny znak wodny dodawany do obrazów i wideo generowanych przez AI. Wprowadza niewidoczny szum umożliwiający weryfikację aut"
+      "definition": "Synthetic Identifier. Technologia niewidzialnego znaku wodnego dodawanego do obrazów i materiałów wideo generowanych przez AI. Wprowadza specjalny szum niewidoczny dla ludzkiego oka, który pozwala zweryfikować autentyczność treści. Ułatwia wykrywanie materiałów wygenerowanych sztucznie oraz ogranicza dezinformację. Jest stosowana m.in. do..."
     },
     {
       "entry": "WIZJA",
@@ -506,7 +506,7 @@
     },
     {
       "entry": "Kwiat lotosu",
-      "definition": "Kwiat lotosu\" to technika kreatywnego myślenia do rozwijania i porządkowania pomysłów wokół centralnego zagadnienia. Tworzy"
+      "definition": "Kwiat lotosu. Technika kreatywnego myślenia służąca do rozwijania i porządkowania pomysłów wokół jednego centralnego zagadnienia. Polega na tworzeniu ośmiu powiązanych tematów, które następnie rozwija się jako kolejne centra analizy. Metoda pomaga generować innowacyjne rozwiązania i strukturyzować burze mózgów. Jest wykorzystywana w strat..."
     },
     {
       "entry": "Omnichannel",
@@ -1056,7 +1056,7 @@
     },
     {
       "entry": "FRAME",
-      "definition": "FRAPME (Formulate, Render, Attach, Mock, Enable) to 5-etapowy framework dla MVP. Umożliwia strukturyzację i budowę produktu: od hipotez, przez wizualizacje, łączenie komponentów i makiety, po testy rynkowe. Chroni budżet przed wczesnym kodowaniem."
+      "definition": "Formulate, Render, Attach, Mock, Enable. Pięcioetapowy framework strukturyzacji i budowy produktów o minimalnej koniecznej funkcjonalności (MVP). Pomaga krok po kroku sformułować hipotezy biznesowe, stworzyć wizualizacje, połączyć gotowe komponenty, przygotować makiety i bezpiecznie uruchomić testy rynkowe. Chroni budżet przed przedwczesn..."
     },
     {
       "entry": "HiPPO",
@@ -1118,7 +1118,7 @@
     },
     {
       "entry": "DoW",
-      "definition": "Denial of Wallet to atak cybernetyczny generujący ogromne koszty usług AI/chmurowych. Napastnik wymusza nadmierne zużycie tokenów, mocy"
+      "definition": "Denial of Wallet to cyberatak, który poprzez wymuszanie nadmiernego zużycia usług AI lub chmurowych (tokeny, moc obliczeniowa, zapytania API) generuje ogromne koszty, drastycznie podnosząc rachunki firmy, często za pomocą pętli AI lub masowych zapytań."
     },
     {
       "entry": "GCP",
@@ -1199,6 +1199,30 @@
     {
       "entry": "VPC",
       "definition": "Virtual Private Cloud. Wirtualna chmura prywatna wydzielona wewnątrz chmury publicznej. Tworzy w pełni wyizolowaną i bezpieczną przestrzeń sieciową dla firmy. Chroni poufne bazy danych i systemy AI przed atakami hakerów."
+    }
+  ],
+  "`)": [
+    {
+      "entry": "AGENTS",
+      "definition": "[One paragraph clear definition]"
+    }
+  ],
+  "and full body HTML.": [
+    {
+      "entry": "AGENTS",
+      "definition": "[One paragraph clear definition]"
+    }
+  ],
+  "related terms (`## Powiązania`)": [
+    {
+      "entry": "AGENTS",
+      "definition": "[One paragraph clear definition]"
+    }
+  ],
+  "short definition (first paragraph of `## Definicja`)": [
+    {
+      "entry": "AGENTS",
+      "definition": "[One paragraph clear definition]"
     }
   ]
 }
