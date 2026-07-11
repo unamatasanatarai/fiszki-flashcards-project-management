@@ -30,7 +30,7 @@
     },
     {
       "entry": "Cross model feedback",
-      "definition": "Cross Model Feedback to metoda poprawy jakości odpowiedzi AI, gdzie jeden model ocenia pracę drugiego. Pozwala wykrywać błędy, niespójności i halucynacje generowane przez szybsze lub tańsze systemy, często przy użyciu zaawansowanego modelu do recenzji ekonomicznego. Zwiększa jakość i bezpieczeństwo AI."
+      "definition": "Cross Model Feedback to metoda poprawy jakości AI, gdzie jeden model ocenia pracę drugiego. Wykrywa błędy, niespójności i halucynacje tańszych systemów, często używając zaawansowanego modelu do recenzji ekonomicznego. Zwiększa jakość odpowiedzi i bezpieczeństwo automatyzacji."
     },
     {
       "entry": "DELTA",
@@ -38,11 +38,11 @@
     },
     {
       "entry": "GIGO",
-      "definition": "GIGO (Garbage In, Garbage Out) to fundamentalna zasada informatyki i AI. Podkreśla, że jakość danych wejściowych (np. promptów) bezpośrednio determinuje jakość wyników. Błędne dane zawsze prowad"
+      "definition": "\"Garbage In, Garbage Out\" (GIGO) to zasada IT i AI: jakość wyników zależy od jakości danych wejściowych. Błędne dane czy słaby prompt prowadzą do złych rezultatów, których nawet zaawansowana AI nie naprawi."
     },
     {
       "entry": "Human in the Lead",
-      "definition": "„Human in the Lead” to model współpracy z AI, gdzie człowiek jest głównym liderem i odpowiada za cały proces: od projektowania, przez wybór narzędzi i danych, po ocenę ryzyka. AI pełni funkcję wsparcia operacyjnego, a pełna odpowiedzialność za rezultaty spoczywa na człowieku."
+      "definition": "Human in the Lead to model współpracy z AI, w którym człowiek jest głównym liderem i właścicielem procesu. Odpowiada za projektowanie, narzędzia, dane i ryzyko, podczas gdy AI wspiera operacyjnie. Człowiek ponosi pełną odpowiedzialność za końcowe rezultaty."
     },
     {
       "entry": "Human in the Loop",
@@ -74,7 +74,7 @@
     },
     {
       "entry": "Reverse Prompting",
-      "definition": "Reverse Prompting to technika AI analizująca gotowy tekst/obraz/grafikę w celu odtworzenia promptu źródłowego. Umożliwia zrozumienie stylu i struktury treści, ułatwiając tworzenie nowych materiałów o podobnej estetyce. Wykorzystywane w generowaniu obrazów, marketingu i analizie treści AI."
+      "definition": "Reverse Prompting. Technika odwróconego promptowania polegająca na analizie gotowego tekstu, obrazu lub grafiki przez AI w celu odtworzenia promptu źródłowego. Pozwala zrozumieć styl i strukturę wygenerowanej treści. Ułatwia tworzenie nowych materiałów o podobnym klimacie i estetyce. Jest wykorzystywana w generowaniu obrazów, marketingu i..."
     },
     {
       "entry": "SLM",
@@ -86,7 +86,7 @@
     },
     {
       "entry": "SynthID",
-      "definition": "Synthetic Identifier to technologia niewidzialnego znaku wodnego dodawanego do obrazów i wideo generowanych przez AI. Wprowadza niewidoczny szum"
+      "definition": "Niewidzialny znak wodny dodawany do obrazów i wideo generowanych przez AI. Wprowadza niewidoczny szum umożliwiający weryfikację aut"
     },
     {
       "entry": "WIZJA",
@@ -506,7 +506,7 @@
     },
     {
       "entry": "Kwiat lotosu",
-      "definition": "Kwiat lotosu: technika kreatywnego myślenia do rozwijania i porządkowania pomysłów wokół centralnego zagadnienia. Polega na tworzeniu"
+      "definition": "Kwiat lotosu\" to technika kreatywnego myślenia do rozwijania i porządkowania pomysłów wokół centralnego zagadnienia. Tworzy"
     },
     {
       "entry": "Omnichannel",
@@ -538,7 +538,7 @@
     },
     {
       "entry": "SPIN",
-      "definition": "SPIN (Situation, Problem, Implication, Need-payoff) to framework sprzedażowy oparty na zadawaniu pytań o sytuację, problem, konsekwenc"
+      "definition": "Situation, Problem, Implication, Need-payoff. Framework sprzedażowy oparty na zadawaniu pytań sytuacyjnych, problemowych, o konsekwencje oraz o wartość rozwiązania. Pomaga klientowi samodzielnie zrozumieć skalę problemu i potrzebę zakupu. Technika jest szeroko wykorzystywana w sprzedaży B2B i konsultingu. Zwiększa skuteczność rozmów handl..."
     },
     {
       "entry": "Storyboard",
@@ -1056,7 +1056,7 @@
     },
     {
       "entry": "FRAME",
-      "definition": "F.R.A.M.E. to pięcioetapowy framework budowy MVP. Pozwala sformułować hipotezy, stworzyć wizualiz"
+      "definition": "FRAPME (Formulate, Render, Attach, Mock, Enable) to 5-etapowy framework dla MVP. Umożliwia strukturyzację i budowę produktu: od hipotez, przez wizualizacje, łączenie komponentów i makiety, po testy rynkowe. Chroni budżet przed wczesnym kodowaniem."
     },
     {
       "entry": "HiPPO",
@@ -1118,7 +1118,7 @@
     },
     {
       "entry": "DoW",
-      "definition": "Denial of Wallet to cyberatak generujący ogromne koszty dla firm poprzez wymuszenie nadmiernego zużycia usług AI/chmurowych (tokenów, mocy obliczeniowej, zapytań API), co prowadzi do drastycznego wzrostu rachunków."
+      "definition": "Denial of Wallet to atak cybernetyczny generujący ogromne koszty usług AI/chmurowych. Napastnik wymusza nadmierne zużycie tokenów, mocy"
     },
     {
       "entry": "GCP",
